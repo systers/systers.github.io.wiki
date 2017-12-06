@@ -8,7 +8,7 @@ In order to engage with the community, you can sign up on [Systers Open Source S
 ## Code of Conduct
 A primary goal of Systers is to be inclusive to the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
 
-See the full [Code of Conduct](systers.github.io/code_of_conduct.md) and the [Reporting Guidelines](systers.github.io/reporting_guidelines.md).
+See the full [Code of Conduct](https://github.com/systers/systers.github.io/blob/master/code_of_conduct.md) and the [Reporting Guidelines](https://github.com/systers/systers.github.io/blob/master/reporting_guidelines.md).
 
 ## systers.github.io
 This is the main github webpage for Systers.
