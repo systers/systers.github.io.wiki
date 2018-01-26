@@ -25,4 +25,4 @@ Participants will be presented with two recent studies conducted by the CDC pert
 * Rhythm
 * Jennifer
 
-**Note: Please don't email mentors directly. All personal emails will be ignored. If you want to contact us, visit our [Systers Open Source Slack](http://systers.io/slack-systers-opensource/) and join #gsoc-general, #gsoc-questions, and #pc-prep-kit channel and leave us a message there.**
+**Note: Visit our [Systers Open Source Slack](http://systers.io/slack-systers-opensource/) and join #questions, and #pc-prep-kit channel and engage with the community.**
