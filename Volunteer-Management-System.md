@@ -1,5 +1,5 @@
-Systers has many volunteers and potential volunteers that offer their skills, time and commitment to our vision.  However, there is no system in place to track volunteers, their hours, and run reports.   Many volunteers actually track and report their volunteer hours with Systers/ABI to their employers.  The employers in turn may provide an incentive and often times match their hours volunteering with a monetary donation to the institute.  
-Additionally, as part of their internal current process (Figure 1), companies contact ABI finance department to verify hours worked by their employees/volunteers that was reported.  ABI finance confirms volunteer hours with Systers program manager and has to send that confirmation back to the company.  The new implemented VMS will manage volunteer contact information, track hours and events they worked, and providing reporting functionality at the least. 
+Systers has many volunteers and potential volunteers that offer their skills, time and commitment to our vision.  However, there is no system in place to track volunteers, their hours, and run reports. Many volunteers actually track and report their volunteer hours with Systers/AnitaB.org to their employers.  The employers, in turn, may provide an incentive and often times match their hours volunteering with a monetary donation to the organization.  
+Additionally, as part of their internal current process (Figure 1), companies contact AnitaB.org finance department to verify hours worked by their employees/volunteers that was reported.  AnitaB.org finance confirms volunteer hours with Systers program manager and has to send that confirmation back to the company.  The new implemented VMS will manage volunteer contact information, track hours and events they worked and providing reporting functionality at the least. 
 
 Review [VMS Requirements document](https://github.com/systers/vms/tree/master/docs)
 
@@ -14,14 +14,14 @@ Review [VMS Requirements document](https://github.com/systers/vms/tree/master/do
 * Difficulty: Intermediate
 
 ## Application Advice
-If you want to become a Outreachy student, do the following:
+If you want to become a GSoC student, do the following:
 
 * Read [Volunteer Management System Requirements Document](https://github.com/systers/vms/blob/develop/docs/Systers_GSoC14_VMS_Requirements.pdf)
 * Deploy the project on your local machine
-* Make a contributions to VMS or provide proof that you have enough experience with Python and Django. You can find [easy TODO tasks](https://github.com/systers/vms/issues?q=is%3Aissue+is%3Aopen+label%3A%22Difficulty%3A+Easy%22) on our GitHub issues page.
+* Make a contribution to VMS or provide proof that you have enough experience with Python and Django. You can find [easy TODO tasks](https://github.com/systers/vms/issues?q=is%3Aissue+is%3Aopen+label%3A%22Difficulty%3A+Easy%22) on our GitHub issues page.
 * Make a rough timeline and split up the idea into tasks. If possible create a prototype, identify possible issues early.
 * Talk to a mentor.
-* Apply on the Outreachy website. FYI no late submissions will be accepted.
+* Start your GSoC application. FYI no late submissions will be accepted.
 
 ## Project ideas
 * Unit Testing
@@ -41,4 +41,4 @@ If you want to become a Outreachy student, do the following:
 
 ## Your idea here
 
-If you have an idea of your how to improve VMS, drop us a message to discuss it :)
+If you have an idea of your how to improve VMS, drop us a message on #vms channel to discuss it :)
