@@ -15,6 +15,10 @@ Participants will be presented with two recent studies conducted by the CDC pert
 - Medication & Labels
 - Peace Corps Policies
 
+### Repo
+[PC Prep Kit](https://github.com/systers/PC-Prep-Kit)
+
+
 ## Project ideas
 * Unit Testing
 * UI Improvements (to match Peace Corps guidelines)
