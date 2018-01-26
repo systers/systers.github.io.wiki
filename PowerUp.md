@@ -22,3 +22,15 @@ Preadolescent girls need better options for reproductive health and self-esteem 
 * Language: XCode
 * Framework: iOS SDK
 * Difficulty: Novice to Intermediate
+
+
+## Project ideas
+* Unit Testing
+* Current Emotion
+* Powers (Telepathy, Strength, etc.)
+* Age Transition
+* Avatars with Accessible Customization (Wheelchairs, Hearing Aids, Walking Stick, etc.)
+
+## Your Idea Here
+
+If you have an idea of your how to improve PowerUp, drop us a message on #powerup channel to discuss it :)
