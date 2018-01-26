@@ -8,21 +8,19 @@ Participants will be presented with two recent studies conducted by the CDC pert
 
 ### Initial Features
 
-1. Login Page
-2. Info Kit 
-3. Stages
+1. Info Kit 
+2. Stages
 - Intro
 - Malaria 101
 - Medication & Labels
 - Peace Corps Policies
 
-### Repo
-[New] [PC Prep Kit (Web)](https://github.com/systers/PC-Prep-Kit/issues)
+## Project ideas
+* Unit Testing
+* UI Improvements (to match Peace Corps guidelines)
+* More levels of gamification
+  * To teach about Malaria
 
+## Your Idea Here
 
-## Mentors
-* Visitha
-* Rhythm
-* Jennifer
-
-**Note: Visit our [Systers Open Source Slack](http://systers.io/slack-systers-opensource/) and join #questions, and #pc-prep-kit channel and engage with the community.**
+If you have an idea of your how to improve PC Prep Kit, drop us a message on #pc-prep-kit channel to discuss it :)
