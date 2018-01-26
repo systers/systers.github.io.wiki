@@ -14,7 +14,7 @@ If you want to become a GSoC student, do the following:
 * Make a contributions to Systers Portal or provide proof that you have enough experience with Python and Django. You can find [easy TODO tasks on our GitHub issues page](https://github.com/systers/portal/issues?q=is%3Aissue+is%3Aopen+label%3A%22Difficulty%3A+EASY%22).
 * Make a rough timeline and split up the idea into tasks. If possible create a prototype, identify possible issues early.
 * Talk to a mentor.
-* Apply on the Outreachy website. FYI no late submissions will be accepted.
+* Start your GSoC application today. FYI no late submissions will be accepted.
 
 ## Project ideas
 
@@ -25,7 +25,7 @@ If you want to become a GSoC student, do the following:
 
 ### Your idea here
 
-If you have an idea of your how to improve Systers Portal, drop us a message to discuss it :)
+If you have an idea of your how to improve Systers Portal, drop us a message in #portal to discuss it :)
 
 ## Development Environment
 * Language: Python
