@@ -6,12 +6,6 @@ Peace Corps is looking to create an inclusive hub to highlight all of the projec
 1. Presenting All of the Peace Corps Projects, including discontinued projects.
 2. GitHub Login
 
-## Project ideas
-* Unit Testing
-* UI Improvements (to match Peace Corps guidelines)
-* Discussion Forum
-* Section to Highlight Contributors
-
 ## Development Environment
 Language: Ruby on Rails
 
@@ -26,6 +20,11 @@ Level of Difficulty: Medium
 * [PCHub Detail Design Documentation](https://docs.google.com/presentation/d/1D_6P7iuT4En1I_R66iP0-BW9zEIvjs6khLF324Jia-M/edit#slide=id.g5baf8cfec_0_13)
 * [PCHub Demo site](http://peacecorpshub.weebly.com/home.html)
 
+## Project ideas
+* Unit Testing
+* UI Improvements (to match Peace Corps guidelines)
+* Discussion Forum
+* Section to Highlight Contributors
 
 ## Your Idea Here
 
