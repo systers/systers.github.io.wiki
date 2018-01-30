@@ -16,7 +16,8 @@ We need help on the automation processes of Systers. Currently, there are no reg
 * Difficulty: Novice to Intermediate
 
 ### Project Ideas
-* Google Material Design
+* Refactor Code
+* Update apps to follow Google Material Design
 * Regression/Integration Tests
 * Automated Builds
 * Code Coverage at 90%+
@@ -31,6 +32,7 @@ We need help on the automation processes of Systers. Currently, there are no reg
 
 ### Project Ideas
 * Linting Tools
+* Code Refactor
 * Regression/Integration Tests
 * Automated Builds
 * Code Coverage at 90%+
