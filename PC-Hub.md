@@ -9,8 +9,8 @@ Peace Corps is looking to create an inclusive hub to highlight all of the projec
 ## Project ideas
 * Unit Testing
 * UI Improvements (to match Peace Corps guidelines)
-* Contributors highlight
 * Discussion Forum
+* Section to Highlight Contributors
 
 ## Development Environment
 Language: Ruby on Rails
