@@ -22,6 +22,7 @@ Participants will be presented with two recent studies conducted by the CDC pert
 ## Project ideas
 * Unit Testing
 * UI Improvements (to match Peace Corps guidelines)
+* Expand on the Doctor AI bot (include additional symptoms and interaction)
 * More levels of gamification
   * To teach about Malaria
 
