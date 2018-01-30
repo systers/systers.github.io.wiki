@@ -15,6 +15,18 @@ Participants will be presented with two recent studies conducted by the CDC pert
 - Medication & Labels
 - Peace Corps Policies
 
+## Development Environment
+Language:
+Node.js, Express framework (JavaScript)
+Angular 4 (SCSS, TypeScript, HTML)
+Mocha, Supertest, Should.js (Backend Testing)
+Jasmine, Karma (Angular Testing)
+MySQL + Sequalize ORM
+ESLint and TSLint (Linting tools)
+
+Level of Difficulty: Medium
+
+
 ### Repo
 [PC Prep Kit](https://github.com/systers/PC-Prep-Kit)
 
