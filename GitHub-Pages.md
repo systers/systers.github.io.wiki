@@ -1,5 +1,5 @@
 ## Summary
-We need help on the automation processes of Systers. Currently, there are no regular releases or consistent tests on each of the projects. Below, you will find groups of projects that need refactoring and integration/regression tests completed in each repo.
+There is a lot of confusion on how to get started in Systers Open Source and we want you to help integrate orientation videos, tutorials, and procedures to help new contributors get onboarded to the community.
 
 ## GitHub Web Pages
   - [systers.io](http://systers.io/)
