@@ -28,7 +28,7 @@ Level of Difficulty: Medium
 
 
 ### Repo
-[PC Prep Kit](https://github.com/systers/PC-Prep-Kit)
+[PC Prep Kit](https://github.com/systers/PC-Prep-Kit/tree/develop)
 
 
 ## Project ideas
