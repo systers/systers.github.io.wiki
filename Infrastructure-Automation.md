@@ -3,11 +3,11 @@ We need help on the automation processes of Systers. Currently, there are no reg
 
 
 ## Android
-[PowerUp- Android](https://github.com/systers/powerup-android)
-[Malaria- Android](https://github.com/systers/malaria-app-android)
-[FirstAide- Android](https://github.com/systers/FirstAide-Android)
-[Conference- Android](https://github.com/systers/conference-android)
-[Volunteers- Android](https://github.com/systers/volunteers-android)
+  - [PowerUp- Android](https://github.com/systers/powerup-android)
+  - [Malaria- Android](https://github.com/systers/malaria-app-android)
+  - [FirstAide- Android](https://github.com/systers/FirstAide-Android)
+  - [Conference- Android](https://github.com/systers/conference-android)
+  - [Volunteers- Android](https://github.com/systers/volunteers-android)
 
 ## Development Environment
 ### Android Development Environment
@@ -23,13 +23,14 @@ We need help on the automation processes of Systers. Currently, there are no reg
 
 
 ## iOS
-[PowerUp- iOS](https://github.com/systers/powerup-ios)
-[Malaria- Android](https://github.com/systers/malaria-app-ios)
-[FirstAide- Android](https://github.com/systers/FirstAide-ios)
-[Conference- Android](https://github.com/systers/conference-ios)
-[Volunteers- Android](https://github.com/systers/volunteers-ios)
+  - [PowerUp- iOS](https://github.com/systers/powerup-ios)
+  - [Malaria- iOS](https://github.com/systers/malaria-app-ios)
+  - [FirstAide- iOS](https://github.com/systers/FirstAide-ios)
+  - [Conference- iOS](https://github.com/systers/conference-ios)
+  - [Volunteers- iOS](https://github.com/systers/volunteers-ios)
 
 ### Project Ideas
+* Linting Tools
 * Regression/Integration Tests
 * Automated Builds
 * Code Coverage at 90%+
@@ -42,11 +43,11 @@ We need help on the automation processes of Systers. Currently, there are no reg
 
 
 ## Python/Django
-[Portal](https://github.com/systers/portal)
-[Volunteer Management System](https://github.com/systers/vms)
-[Mailman3](https://github.com/systers/mailman3)
-[HyperKitty](https://github.com/systers/hyperkitty)
-[Postorius](https://github.com/systers/postorius)
+  - [Portal](https://github.com/systers/portal)
+  - [Volunteer Management System](https://github.com/systers/vms)
+  - [Mailman3](https://github.com/systers/mailman3)
+  - [HyperKitty](https://github.com/systers/hyperkitty)
+  - [Postorius](https://github.com/systers/postorius)
 
 ### Project Ideas
 * Follows PEP8 Style Guide
