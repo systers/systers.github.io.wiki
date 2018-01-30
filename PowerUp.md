@@ -26,10 +26,14 @@ Preadolescent girls need better options for reproductive health and self-esteem 
 
 ## Project ideas
 * Unit Testing
-* Current Emotion
-* Powers (Telepathy, Strength, etc.)
-* Age Transition
+* 4 New Scenarios + 4 New Mini-games (to follow the scenario)
+* Current Emotion Feature (requires values on each user's response)
+* Add functionality to 4 Powers (Telepathy, Strength, Invisibility & Healing)
+* Age Transition (switch to a level up - secondary or high school) 
 * Avatars with Accessible Customization (Wheelchairs, Hearing Aids, Walking Stick, etc.)
+* Pre-Game Setup Screen
+  * Add family members
+  * Choose family members
 
 ## Your Idea Here
 
