@@ -17,6 +17,7 @@ For GSoC 2018, we have a Slack channel #mailman3 devoted to Mailman features.  B
   - UI Upgrade (Hyperkitty interface to match new AnitaB.org branding)
   - Dynamic sublists
   - Questions on Forms (radio buttons, checkboxes, etc.)
+  - User profiles on HyperKitty (votes for user, emails sent, creation date)
  
 ## Your Idea Here
 
