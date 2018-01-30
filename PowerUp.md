@@ -30,7 +30,9 @@ Preadolescent girls need better options for reproductive health and self-esteem 
 * Current Emotion Feature (requires values on each user's response)
 * Add functionality to 4 Powers (Telepathy, Strength, Invisibility & Healing)
 * Age Transition (switch to a level up - secondary or high school) 
-* Avatars with Accessible Customization (Wheelchairs, Hearing Aids, Walking Stick, etc.)
+* Updating and including all of the design elements created during Outreachy
+  * Avatars with Accessible Customization (Wheelchairs, Hearing Aids, Walking Stick, Crutches, etc.)
+  * New accessories, clothing, and hairstyles.
 * Pre-Game Setup Screen
   * Add family members
   * Choose family members
