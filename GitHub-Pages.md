@@ -10,6 +10,7 @@ There is a lot of confusion on how to get started in Systers Open Source and we 
 ### Project Ideas
 * Add orientation materials to systers.io
 * Integrate Google Calendar with our GitHub Page (celebration)
+  * No embedding.
 * Create a captcha, "Code of Conduct" agreement, and simple "Sign Up" form for both Slack auto-inviters.
   * For example, similar to [techmasters](https://techmasters.chat/) & [WWG](https://www.womenwhogo.org/invite.html)
 
