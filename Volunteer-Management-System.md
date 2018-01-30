@@ -25,6 +25,10 @@ If you want to become a GSoC student, do the following:
 
 ## Project ideas
 * Unit Testing
+* Change the structure to VOLA mobile apps
+  * Switch the top level to "My Events" "Upcoming Events"
+  * Move the current check-in hours down one level.
+* Coordinate with Portal student to provide similar meetup/event information on both applications
 * Searches
   * Search volunteer based on region/city, job/task
   * Search jobs based on region/city
