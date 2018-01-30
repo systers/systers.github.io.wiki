@@ -24,7 +24,8 @@ If you want to become a GSoC student, do the following:
 * Start your GSoC application. FYI no late submissions will be accepted.
 
 ## Project ideas
-* Unit Testing
+* Unit Testing, Integration Testing
+* Upgrade Python, Upgrade Django
 * Change the structure to VOLA mobile apps
   * Switch the top level to "My Events" "Upcoming Events"
   * Move the current check-in hours down one level.
