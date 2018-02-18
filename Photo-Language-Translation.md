@@ -1,5 +1,5 @@
 ### Project Description
-This project initially started out as the Chuukese Picture Dictionary project submitted by Peace Corps Volunteer working in Micronesia with the Chuukese people (Chuuk). The Chuuks have no written language and the volunteers assigned to the community are charged with learning and helping to start with English translation for Chuuk verbal words with pictures.
+This project initially started out as the Chuukese Picture Dictionary project submitted by Peace Corps Volunteers working in Micronesia with the Chuukese people (Chuuk). The Chuuks have no written language and the volunteers assigned to the community are charged with learning and helping to start with English translation for Chuuk verbal words with pictures.
 ### Initial Features
 The scope of work for this project implementation is as follows.
 * Designed with Peace Corps overall country/installation login so that all PCVs can use this application at any installation.
