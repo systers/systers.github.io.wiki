@@ -27,7 +27,7 @@ There is a lot of confusion on how to get started in Systers Open Source and we 
 * Create a captcha, "Code of Conduct" agreement, and simple "Sign Up" form for both Slack auto-inviters.
   * For example, similar to [techmasters](https://techmasters.chat/) & [WWG](https://www.womenwhogo.org/invite.html)
 * Create a GitHub login authentication.
-  * For example, [Arizona Web Dev](https://azwebdevs.org/signin) uses GitHub to authorize and checks to see if the use is located in Arizona.
+  * For example, [Arizona Web Dev](https://azwebdevs.org/signin) uses GitHub to authorize and checks to see if the user is located in Arizona.
 
 
 
