@@ -19,8 +19,8 @@ There is a lot of confusion on how to get started in Systers Open Source and we 
       * No embedding.
 
 ## GitHub Web Pages (Slack)
-  - [systers.io/slack-systers-opensource/](http://systers.io/slack-systers-opensource/)
-  - [systers.io/slack-ghc/](http://systers.io/slack-ghc)
+  - [systers.io/slack-systers-opensource/](https://github.com/systers/slack-systers-opensource/tree/gh-pages)
+  - [systers.io/slack-ghc/](https://github.com/systers/slack-ghc/tree/gh-pages)
 
 ### Project Ideas
 * **Create mock screens first.**
