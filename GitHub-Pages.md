@@ -8,6 +8,7 @@ There is a lot of confusion on how to get started in Systers Open Source and we 
 * Add orientation materials to systers.io
   * Creating an extensive newcomers site such as [Public Lab](https://publiclab.github.io/community-toolbox/).
   * Adding the software development lifecycle with Systers Open Source 
+  * Adding a page for contributor recognition, similar to [Coala's](https://coala.io/#/getinvolved).
 
 ## GitHub Web Pages (Celebration)
   - [systers.io/celebration](http://systers.io/celebration)
