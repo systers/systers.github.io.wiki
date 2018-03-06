@@ -16,6 +16,7 @@ Level of Difficulty: Intermediate
 * Application must work offline. Application must automatically sync with the cloud database to fetch latest information whenever application is connected to the internet.
 * UI Improvements (to match Peace Corps guidelines)
 * Fixing JS related issues caused by the virtual DOM of EmberJS
+* Updating security vulnerabilities
 * Accessibility features such as voice-text transcription and so on
 
 
