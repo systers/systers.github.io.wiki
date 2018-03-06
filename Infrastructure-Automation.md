@@ -39,7 +39,7 @@ We need help on the automation processes of Systers. Currently, there are no reg
 
 ## Development Environment
 ### iOS Development Environment
-* Language: XCode
+* Language: Swift
 * Framework: iOS SDK
 * Difficulty: Novice to Intermediate
 
