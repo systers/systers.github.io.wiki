@@ -29,7 +29,7 @@ Level of Difficulty: Intermediate
 * [Initial Design Document](http://tyrocredence4.blogspot.in/)
 * [Deployed application](http://pc-lang-dev.systers.org)
 
-## Your Idea Here
+## Communicate with Us on Slack!
 
-If you have an idea of your how to improve PLT, drop us a message on #language-translation channel to discuss it :)
+If you have an idea of your how to improve PLT, drop us a message on [#language-translation](https://systers-opensource.slack.com/messages/C0QKAE73K/) channel to discuss it :)
 
