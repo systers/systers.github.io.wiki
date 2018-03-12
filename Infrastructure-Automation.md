@@ -66,4 +66,4 @@ We need help on the automation processes of Systers. Currently, there are no reg
 
 ## Your Idea Here
 
-If you have an idea of how to improve our quality assurance, drop us a message on #systers channel to discuss it :)
+If you have an idea of how to improve our quality assurance, drop us a message on [#infrastructure channel](https://systers-opensource.slack.com/messages/C0QJXC8SK/) to discuss it :)
