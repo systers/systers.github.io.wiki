@@ -25,6 +25,9 @@ Level of Difficulty: Medium
 * UI Improvements (to match Peace Corps guidelines)
 * Discussion Forum
 * Section to Highlight Contributors
+* Dynamic changes based on most contributed to the github repo. "Top Contributers" Section.
+* Login Authentication - Allows Peace Corps officials to sign up with @peacecorps.gov email alias
+  * Use badges to mark "Peace Corps" officials in the forums.
 
 ## Your Idea Here
 
