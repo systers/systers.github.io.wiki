@@ -38,6 +38,6 @@ There is a lot of confusion on how to get started in Systers Open Source and we 
 * Difficulty: Novice to Intermediate
 
 
-## Your Idea Here
+## Communicate with Us on Slack!
 
 If you have an idea of how to improve the community with GitHub pages, message us on [#gh-pages](https://systers-opensource.slack.com/messages/C99N86T43/) channel to discuss it :)
