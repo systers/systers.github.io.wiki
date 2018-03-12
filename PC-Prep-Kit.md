@@ -40,6 +40,6 @@ Level of Difficulty: Medium
 * More levels of gamification
   * To teach about Malaria
 
-## Your Idea Here
+## Communicate with Us on Slack!
 
-If you have an idea of your how to improve PC Prep Kit, drop us a message on #pc-prep-kit channel to discuss it :)
+If you have an idea of how to improve PC Prep Kit, drop us a message on [#pc-prep-kit channel](https://systers-opensource.slack.com/messages/C35G5QAFQ/) to discuss it :)
