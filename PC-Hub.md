@@ -29,6 +29,6 @@ Level of Difficulty: Medium
 * Login Authentication - Allows Peace Corps officials to sign up with @peacecorps.gov email alias
   * Use badges to mark "Peace Corps" officials in the forums.
 
-## Your Idea Here
+## Communicate with Us on Slack!
 
-If you have an idea of your how to improve PC Hub, drop us a message on #pchub channel to discuss it :)
+If you have an idea of how to improve PC Hub, drop us a message on [#pc-hub channel](https://systers-opensource.slack.com/messages/C0C9VKA8N/) to discuss it :)
