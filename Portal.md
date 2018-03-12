@@ -21,6 +21,7 @@ If you want to become a GSoC student, do the following:
 * Create a backend to store all the meetup data
 * Coordinate with VMS student to use the same login information for both
 * Upgrade the UI to match the new AnitaB.org branding
+* Goal is to have [Locals](https://community.anitab.org/) and [Systers](https://anitab.org/systers/) in 1 Location (Portal)
 * Work on the Meetup Features
   * Users can view a radius around their city
   * [Systers Portal Meetup app (continuation)](https://github.com/systers/ossprojects/wiki/Meetup-Features)
