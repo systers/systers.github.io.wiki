@@ -19,6 +19,6 @@ For GSoC 2018, we have a Slack channel #mailman3 devoted to Mailman features.  B
   - Questions on Forms (radio buttons, checkboxes, etc.)
   - User profiles on HyperKitty (votes for user, emails sent, creation date)
  
-## Your Idea Here
+## Communicate with Us on Slack!
 
-Drop us a message in #mailman3 channel to discuss it! :)
+Drop us a message in the [#mailman3 channel](https://systers-opensource.slack.com/messages/C0QK5PCNS/) to discuss it! :)
