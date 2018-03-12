@@ -44,6 +44,6 @@ If you want to become a GSoC student, do the following:
   * Your Idea here
 * Issues tagged as needed [enhancements](https://github.com/systers/vms/issues?q=is%3Aissue+is%3Aopen+label%3A%22Type%3A+Enhancement%22).
 
-## Your Idea Here
+## Communicate with Us on Slack!
 
-If you have an idea of your how to improve VMS, drop us a message on #vms channel to discuss it :)
+If you have an idea of how to improve VMS, drop us a message in the [#vms channel](https://systers-opensource.slack.com/messages/C0FSZS007/) to discuss it :)
