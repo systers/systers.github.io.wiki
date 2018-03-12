@@ -28,9 +28,9 @@ If you want to become a GSoC student, do the following:
 * Issues tagged as [enhancements](https://github.com/systers/portal/issues?q=is%3Aissue+is%3Aopen+label%3A%22Type%3A+Enhancement%22)
 * We would be happy to have your suggestions to enhance Systers Portal
 
-### Your idea here
+## Communicate with Us on Slack!
 
-If you have an idea of your how to improve Systers Portal, drop us a message in #portal to discuss it :)
+If you have an idea of how to improve Systers Portal, drop us a message in the [#portal channel](https://systers-opensource.slack.com/messages/C0FGYV50U/) to discuss it :)
 
 ## Development Environment
 * Language: Python
