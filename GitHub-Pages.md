@@ -34,7 +34,7 @@ There is a lot of confusion on how to get started in Systers Open Source and we 
 
 ## Development Environment
 * Language: HTML/CSS
-* Framework: Bootstrap
+* Framework: [Work with Technical Mentor]
 * Difficulty: Novice to Intermediate
 
 
