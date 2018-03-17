@@ -24,6 +24,7 @@ If you want to become a GSoC student, do the following:
 * Start your GSoC application. FYI no late submissions will be accepted.
 
 ## Project ideas
+* Create an API to help communicate with VOLA.
 * Unit Testing, Integration Testing
 * Upgrade Python, Upgrade Django
 * Change the structure to VOLA mobile apps
