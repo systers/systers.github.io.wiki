@@ -24,7 +24,7 @@ Jasmine, Karma (Angular Testing)
 MySQL + Sequalize ORM
 ESLint and TSLint (Linting tools)
 
-Level of Difficulty: Medium
+Level of Difficulty: Medium to High
 
 
 ### Repo
@@ -32,13 +32,27 @@ Level of Difficulty: Medium
 
 
 ## Project ideas
-* Unit Testing
-* UI Improvements (to match Peace Corps guidelines)
-* Expand on the Doctor AI bot (include additional symptoms and interaction)
+* Completing the Prevention Methods Stage
+* Completing Food Security/ Partnership Stage
+* Expand Doctor Chat
+  * Making it more robust 
+  * Adding more interaction to it in addition to symptoms and medication
+* UI Improvements (to match with Peace Corps guidelines)
+* Complete the Policy Check and Add a Certificate at the end of Course Completion
 * Expand the Info Toolkit (create animations and transitions when a tool is earned)
 * Animations/Transitions need to be added to each game element in each stage
 * More levels of gamification
   * To teach about Malaria
+
+**Note:** The ideas are in the descending order of priority. 
+
+### Resources for information
+* [About Peace Corps](https://www.peacecorps.gov/)
+* [About Malaria](https://www.ted.com/talks/sonia_shah_3_reasons_we_still_haven_t_gotten_rid_of_malaria)
+* [Food Security](https://www.peacecorps.gov/malawi/stories/buzz-about-malaria-and-food-security/)
+* [Partnership with President's Malaria Initiative](https://www.peacecorps.gov/news/library/peace-corps-and-the-presidents-malaria-initiative-announce-malaria-partnership/)
+
+You can look for more information on the Peace Corps website.
 
 ## Communicate with Us on Slack!
 
