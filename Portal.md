@@ -17,7 +17,6 @@ If you want to become a GSoC student, do the following:
 * Start your GSoC application today. FYI no late submissions will be accepted.
 
 ## Project ideas
-* Create an API to use with VOLA mobile app
 * Create a backend to store all the meetup data
 * Coordinate with VMS student to use the same login information for both
 * Upgrade the UI to match the new AnitaB.org branding
