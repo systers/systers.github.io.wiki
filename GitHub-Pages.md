@@ -8,6 +8,7 @@ There is a lot of confusion on how to get started in Systers Open Source and we 
 * Add orientation materials to systers.io
   * Creating an extensive newcomers site such as [Public Lab](https://publiclab.github.io/community-toolbox/).
   * Adding the software development lifecycle with Systers Open Source 
+    * Updating the current static PNG to be an interactive dynamic lifecycle (i.e. User clicks on a box "Requirements" and a modal window pops up with clear steps.)
   * Adding a page for contributor recognition, similar to [Coala's](https://coala.io/#/getinvolved).
 
 ## GitHub Web Pages (Celebration)
@@ -16,7 +17,7 @@ There is a lot of confusion on how to get started in Systers Open Source and we 
 * **Create mock screens first.**
 * Include an overview of Systers Communities, upcoming events, and how to join. Similar to [Community](https://community.anitab.org/).
   * A separate Calendar and "About Us" or "Contact Us" needs to be included.
-    * Integrate Google Calendar with our GitHub Page (celebration)
+    * Export Google Calendar events into a customized built calendar.
       * No embedding.
 
 ## GitHub Web Pages (Slack)
