@@ -8,5 +8,5 @@
 
 **Documentation**
 
-* [Project Requirements](link)
-* [Setup and Install](link)
+* [Project Requirements](https://github.com/systers/systers.github.io)
+* [Setup and Install](https://github.com/systers/systers.github.io)
