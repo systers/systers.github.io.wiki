@@ -13,17 +13,27 @@ See the full [Code of Conduct](https://github.com/systers/systers.github.io/blob
 ## systers.github.io
 
 This is the main github webpage for Systers.  It contains information about our various open source projects, the programs we participate in (as well as their historical data), information about how to contribute, and general information about how to contact us.
-### [Getting Started](https://github.com/systers/systers.github.io/labels/First%20Timers%20Only)
-### [How to contribute](http://systers.io/open-source-workflow)
-### Setup & Installation Guidelines
-### Installation
-To preview, run these commands in your terminal (as long as you’ve previously installed [node](https://nodejs.org/en/download/)):
 
-1. git clone https://github.com/systers/systers.github.io
-2. cd systers.github.io
-3. npm install
-4. npm start
+### Setup for Developers
 
-Then open http://localhost:8050 in your browser, you should see a current version of the website!
+1. Make sure you have downloaded the installed [node](https://nodejs.org/en/download/).
+2. Go to [the project repo](https://github.com/systers/systers.github.io/) and fork it by clicking "Fork" 
+3. If you are working on Windows, download [Git Bash for Windows](https://git-for-windows.github.io/) to get a full Unix bash with Git functionality.
+4. Clone the forked repo to your desktop `git clone https://github.com/YOUR_USERNAME/systers.github.io.git`
+5. Initialize Git. `git init`
+6. cd systers.github.io
+7. npm install
+8. npm start
+9. Open http://localhost:8050 in your browser. You should see a current version of the website and can start contributing!
+
+### Getting Started
+
+* You can subscribe to our [Systers Open Source Mailing list](http://systers.org/mailman/listinfo/systers-opensource) and shoot an introductory email.
+* You can join our slack channel and navigate to #gh-pages channel.
+* You can start by solving the [Newcomer Issues](https://github.com/systers/systers.github.io/labels/First%20Timers%20Only).
+* Contribution Guidelines
+** Please follow the guidelines given in the [Systers Open Source Workflow](http://systers.io/open-source-workflow) for contributing to Systers.
+** Pick an open issue from the existing [issue list](https://github.com/systers/systers.github.io/issues), claim it in the comments, after getting the issue assigned by a maintainer, start working on it according to the Systers Open Source Workflow.
+** Before you create a new issue, please go through our [issue list](https://github.com/systers/systers.github.io/issues?utf8=%E2%9C%93&q=is%3Aissue) and ensure that the issue you are reporting has not been already reported.
 
 [![Remix on Glitch](https://cdn.glitch.com/2703baf2-b643-4da7-ab91-7ee2a2d00b5b%2Fremix-button.svg)](https://glitch.com/edit/#!/import/github/systers/systers.io)
