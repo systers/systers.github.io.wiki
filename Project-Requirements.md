@@ -1,1 +1,0 @@
-* Download and install [node](https://nodejs.org/en/download/).
