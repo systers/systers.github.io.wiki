@@ -1,24 +1,12 @@
-# StudentName
-
-## Work Hours
-
-| Days  | Hours (IST) | Meeting | Tool |
-| ----- | ----------- | ------- | ---- |
-| Monday  | 10:00 - 18:00  | N/A | Slack |
-| Tuesday  | 10:00 - 18:00 | N/A | Slack |
-| Wednesday  | 10:00 - 18:00 | N/A | Slack |
-| Thursday  | 10:00 - 18:00 | Team Meeting | Zoom, Slack |
-| Friday  | 10:00 - 18:00 | 1:1 MentorName (every 2 weeks) | Google Hangouts, Slack |
-| Saturday  | 10:00 - 18:00 | ALL Teams Meeting | Zoom, Slack |
-| Sunday  | 10:00 - 18:00 | N/A | Slack |
+# Baani
 
 ## Short Bio
 
-TBD
+I am a sophomore at IIIT Delhi, India pursuing a B.Tech in Computer Science & Engineering. I love to play around with code & build stuff that impacts lives.
 
 ## Profile Links
 
-[Gmail](mailto:email) | [My Blog](link) | [GitHub](https://github.com/UserName) | [LinkedIn](https://www.linkedin.com/in/StudentName) | GSoC 2018 Proposal Link? | GSoC 2018 Finalized Timeline Link?
+[Gmail](mailto:baani16234@iiitd.ac.in) | [My Blog](https://medium.com/@BaaniLeen) | [GitHub](https://github.com/BaaniLeen) | [LinkedIn](https://www.linkedin.com/in/baani-leen-kaur-jolly-78b81a133/)
 
 ### Weekly Status Report for Week 1
 
