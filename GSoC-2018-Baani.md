@@ -6,7 +6,7 @@ I am a sophomore at IIIT Delhi, India pursuing a B.Tech in Computer Science & En
 
 ## Profile Links
 
-[Gmail](mailto:baani16234@iiitd.ac.in) | [My Blog](https://medium.com/@BaaniLeen) | [GitHub](https://github.com/BaaniLeen) | [LinkedIn](https://www.linkedin.com/in/baani-leen-kaur-jolly-78b81a133/)
+[Gmail](mailto:baani16234@iiitd.ac.in) | [My Blog](https://medium.com/@BaaniLeen) | [GitHub](https://github.com/BaaniLeen) | [LinkedIn](https://www.linkedin.com/in/baani-leen-kaur-jolly-78b81a133/) | [My Proposal] (https://docs.google.com/document/d/1lOpsQ88V9xoUb25Rvq5kr7oSROoEXuBW3eUo1cx6vy0/edit?usp=sharing)
 
 ### Weekly Status Report for Week 1
 
