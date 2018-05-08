@@ -4,19 +4,18 @@
 
 | Days  | Hours (IST) | Meeting | Tool |
 | ----- | ----------- | ------- | ---- |
-| Monday  | 10:00 - 18:00  | N/A | Slack |
-| Tuesday  | 10:00 - 18:00 | N/A | Slack |
-| Wednesday  | 10:00 - 18:00 | GH Pages - All Team Meeting (08:00 - 09:00) | Slack, Zoom |
-| Thursday  | 10:00 - 18:00 | Team Meeting | Zoom, Slack |
-| Friday  | 10:00 - 18:00 | 1:1 MentorName (every 2 weeks) | Google Hangouts, Slack |
-| Saturday  | 10:00 - 18:00 | N/A | Slack |
-| Sunday  | 10:00 - 18:00 | Team Baani Round Robin Meeting(22:30 - 22:45) | Slack, Zoom |
+| Monday  | 06:00 - 14:00 | N/A | Slack |
+| Tuesday  | 06:00 - 14:00 | 1:1 Meeting Ancy Baani (08:00 - 08:30) | Google Hangouts, Slack |
+| Wednesday  | 06:00 - 14:00 | GH Pages - All Team Meeting (08:00 - 09:00) | Slack, Zoom |
+| Thursday  | 06:00 - 13:00 & 23:00-00:00 | N/A | Slack |
+| Friday  | 06:00 - 13:00 & 21:30-22:30 | GSoC Happy Hour (21:30-22:30) | Slack |
+| Saturday  | 06:00 - 08:00 | N/A | Slack |
 
 ## Short Bio
 
 I am a sophomore at IIIT Delhi, India pursuing a B.Tech in Computer Science & Engineering. I love to play around with code & build stuff that impacts lives.
 
-I am one of the 6 [Google Venkat Scholars](https://edu.google.com/scholarships/venkat-panchapakesan-memorial-scholarship/), and also one of the 100 [Women Techmakers Udacity scholars](https://www.womentechmakers.com/udacityscholars/baani-leen-kaur-jolly), worldwide.
+I am one of the 6 [Google Venkat Scholars](https://edu.google.com/scholarships/venkat-panchapakesan-memorial-scholarship/), and also one of the 100 [Women Techmakers Udacity scholars](https://www.womentechmakers.com/udacityscholars/baani-leen-kaur-jolly), worldwide. I am also a recipient of the Facebook F8 scholarship, Google Developers Day Conference scholarship, Grace Hoppers Celebrations, India conference scholarship by Google.
 
 I have always been creative and full of new ideas and themes, and programming just gives me the tools to implement them.
 
