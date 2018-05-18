@@ -60,3 +60,33 @@ N/A
 
 **How does your progress compare to your project schedule?**
 N/A
+
+### Weekly Status Report for Week 1 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Setting up an Angular app for current codebase, while ensuring code does not break. (Issue #175)
+2. Attended Github Pages Weekly meeting, Community session, 1:1 with Janice, 1:1 with Divyanshu.
+3. Submitted the PR for the nav-bar(as discussed in all-teams meeting).
+4. Actively participate in slack discussion.
+
+**What issues or roadblocks have you encountered this week?**
+Was awaiting confirmation from mentors & May, is I could make the app from scratch without worrying about the existing codebase or not.
+
+**Have they been resolved, and if so, how?**
+Yes. After getting mentor's approval. I got May's approval yesterday.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Data Collection.
+2. Creating a database JSON file (use ER diagram), using data from GSoC 2015-2017.
+3. Attend all the Team Building Sessions, weekly GH-Pages sessions & 1:1 meetings.
+
+**How does your progress compare to your project schedule?**
+It is in sync with it.
