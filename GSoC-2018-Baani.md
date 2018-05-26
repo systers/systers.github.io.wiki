@@ -27,44 +27,6 @@ I have always been creative and full of new ideas and themes, and programming ju
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-1. Updated Slack profile and the Wiki page.
-2. Attended Github Pages Weekly meeting (26th April)
-3. Had a 1:1 meeting with Ancy.(1st May)
-4. Had a 1:1 meeting with Divyanshu.(2nd May)
-5. Attended the Team Bonding session (29th April)
-6. Attended the Github pages Weekly Meeting : Week 2(2nd May).
-7. Finalised upon the work division between me & Anumeha.
-8. Published my first blog on GSoC.
-9. Actively participate in slack discussion.
-
-**What issues or roadblocks have you encountered this week?**
-N/A
-
-**Have they been resolved, and if so, how?**
-N/A
-
-**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
-N/A
-
-**Is further assistance necessary to resolve existing issues?**
-N/A
-
-**What do you plan to accomplish next week?**
-
-1. Decide upon the technology to be used - Jekyll or Angular JS.
-2. Incorporate the detailed feedback of my mentors in my blog.
-3. Incorporate the feedback of the mentors & the community to improvise on the mockups.
-4. Make a timeline and ask for feedback from mentors.
-5. Attend all the Team Building Sessions, weekly GH-Pages sessions, round robin & 1:1 meetings.
-6. Resolve issue #70 & #170
-
-**How does your progress compare to your project schedule?**
-N/A
-
-### Weekly Status Report for Week 1 (Coding Phase)
-
-**What have you accomplished this week (list specific items accomplished)?**
-
 1. Setting up an Angular app for current codebase, while ensuring code does not break. (Issue #175)
 2. Attended Github Pages Weekly meeting, Community session, 1:1 with Janice, 1:1 with Divyanshu.
 3. Submitted the PR for the nav-bar(as discussed in all-teams meeting).
@@ -90,3 +52,34 @@ N/A
 
 **How does your progress compare to your project schedule?**
 It is in sync with it.
+
+### Weekly Status Report for Week 2
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Sent updated PR for Navigation Bar incorporating changes suggested in Wednesday's All Teams Meeting. (Issue #175)
+2. Attended Github Pages Weekly meeting & 1:1 meetings.
+3. Sent the PR for Contact Us page.
+4. Sent the PR for the JSON Data Files.
+5. Actively participate in slack discussion.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Write a blog for Week 2.
+2. Create the Projects Page.
+3. Create the JSON file for the entire database ( Members - using Github API, Projects, Programs)
+
+**How does your progress compare to your project schedule?**
+On time
