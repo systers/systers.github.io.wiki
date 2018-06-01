@@ -83,3 +83,35 @@ N/A
 
 **How does your progress compare to your project schedule?**
 On time
+
+### Weekly Status Report for Week 3
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Submitted Week 2 PRs - Ensured high modularity in code.
+2. Had a 1:1 with Ancy, Janice; discussed about the contents on the About us page.
+3. Wrote a blog about Angular Lifec.
+4. Submitted PR to shift to icon stack symbols.
+5. Submitted a PR to make the home page slider, using carousel and ngFor.
+6. Attended all teams meeting, presented my work and incorporated the suggestions.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Submit Week 3 PRs.
+2. Write a blog summing up what I learnt in Coding Phase 1.
+3. Check for mobile responsiveness for the app.
+
+**How does your progress compare to your project schedule?**
+On time.
