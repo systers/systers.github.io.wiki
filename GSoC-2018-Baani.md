@@ -90,7 +90,7 @@ On time
 
 1. Submitted Week 2 PRs - Ensured high modularity in code.
 2. Had a 1:1 with Ancy, Janice; discussed about the contents on the About us page.
-3. Wrote a blog about Angular Lifec.
+3. Wrote a blog about Angular Lifecycle Hooks.
 4. Submitted PR to shift to icon stack symbols.
 5. Submitted a PR to make the home page slider, using carousel and ngFor.
 6. Attended all teams meeting, presented my work and incorporated the suggestions.
@@ -109,7 +109,7 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-1. Submit Week 3 PRs.
+1. Submit Week 4 PRs.
 2. Write a blog summing up what I learnt in Coding Phase 1.
 3. Check for mobile responsiveness for the app.
 
