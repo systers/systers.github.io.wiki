@@ -115,3 +115,33 @@ N/A
 
 **How does your progress compare to your project schedule?**
 On time.
+
+### Weekly Status Report for Week 4
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Submitted week 4 PRs.
+2. Had a 1:1 with Ancy, 2:1 with Janice & Divyanshu.
+3. Attended all teams meeting.
+4. Worked on mobile responsiveness of the app.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Make Contact Us page mobile responsive.
+2. Read about using Bootstrap instead of media queries as suggested by Divyanshu.
+3. Submit PR for Week 5.
+
+**How does your progress compare to your project schedule?**
+On time.
