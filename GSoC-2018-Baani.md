@@ -145,3 +145,36 @@ N/A
 
 **How does your progress compare to your project schedule?**
 On time.
+
+### Weekly Status Report for Week 5
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Submitted week 5 PRs.
+2. Incorporated feedback to Week 3 and 4 PRs.
+3. Had a 1:1 with Ancy.
+4. Attended all teams meeting.
+5. Worked on the mobile responsiveness of the App.
+6. Published a blog on Week 4.
+7. Created first timers issues and guided newcomers on getting started.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Setup a DB on MLab.
+2. Store the data in the DB.
+3. Create an API for using the MongoDB database.
+
+**How doesyour progress compare to your project schedule?**
+On time.
