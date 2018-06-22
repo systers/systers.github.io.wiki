@@ -178,3 +178,35 @@ N/A
 
 **How doesyour progress compare to your project schedule?**
 On time.
+
+
+### Weekly Status Report for Week 6
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Submitted week 6 PRs.
+2. Incorporated feedback from mentors.
+3. Had a 1:1 with Ancy.
+4. Attended all teams meeting.
+5. Setup MongoDB on MLab.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Publish Blog.
+2. Submit Week 7 PRs.
+3. Incorporate feedback of mentors.
+
+**How doesyour progress compare to your project schedule?**
+On time.
