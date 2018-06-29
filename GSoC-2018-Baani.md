@@ -5,7 +5,7 @@
 | Days  | Hours (IST) | Meeting | Tool |
 | ----- | ----------- | ------- | ---- |
 | Monday  | 06:00 - 14:00 | N/A | Slack |
-| Tuesday  | 06:00 - 14:00 | 1:1 Meeting Ancy Baani (08:00 - 08:30) | Google Hangouts, Slack |
+| Tuesday  | 06:00 - 14:00 | 1:1 Meeting Ancy Baani (10:00 - 10:30) | Google Hangouts, Slack |
 | Wednesday  | 06:00 - 14:00 | GH Pages - All Team Meeting (08:00 - 09:00) | Slack, Zoom |
 | Thursday  | 06:00 - 13:00 & 23:00-00:00 | N/A | Slack |
 | Friday  | 06:00 - 13:00 & 21:30-22:30 | GSoC Happy Hour (21:30-22:30) | Slack |
@@ -209,4 +209,35 @@ N/A
 3. Incorporate feedback of mentors.
 
 **How doesyour progress compare to your project schedule?**
+On time.
+
+### Weekly Status Report for Week 7
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Submitted week 7 PRs.
+2. Incorporated feedback from mentors on past PRs.
+3. Had a 1:1 with Ancy and Janice.
+4. Attended all teams meeting.
+5. Created newcomers issues.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Publish Blog.
+2. Incorporated feedback of mentors.
+3. Work on Documentation
+
+**How does your progress compare to your project schedule?**
 On time.
