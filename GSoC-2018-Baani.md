@@ -241,3 +241,33 @@ N/A
 
 **How does your progress compare to your project schedule?**
 On time.
+
+### Weekly Status Report for Week 8
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended all meetings
+2. Incorporated feedback from mentors on past PRs.
+3. Had a 1:1 with Ancy and Janice.
+4. Attended all teams meeting.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Publish Blog.
+2. Close past PRs.
+3. Work on Documentation
+
+**How does your progress compare to your project schedule?**
+On time.
