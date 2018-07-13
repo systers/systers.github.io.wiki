@@ -271,3 +271,37 @@ N/A
 
 **How does your progress compare to your project schedule?**
 On time.
+
+### Weekly Status Report for Week 9
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Ported the existing Program Page to the new codebase, integrated it with mLab, and set up the MEAN stack to get data from the mLab DB into the program page, which having minimal code redundancy.
+2. Resolved Merge conflicts (manually), Incorporated feedback from mentors on past PRs.
+3. Create newcomer issues, available to be assigned to others.
+4. Had a 1:1 with May.
+5. Attended all teams meeting.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Set Up the MEAN stack for the slack-systers-opensource inviter.
+2. Ensure validation through reCaptcha.
+3. Add the signing of the Code of conduct. (Compulsory scrolling through it).
+4. Integrate Github Authentication.
+5. Send the data entered by the user to the database.
+6. Send an email to the user, having the link to sign up on slack.
+
+**How does your progress compare to your project schedule?**
+On time.
