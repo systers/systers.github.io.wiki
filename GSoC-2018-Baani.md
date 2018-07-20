@@ -306,3 +306,49 @@ N/A
 
 **How does your progress compare to your project schedule?**
 On time.
+
+### Weekly Status Report for Week 9
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Set up the Slack Open Source MEAN stack App. Sent a PR for the same.
+2. Wrote an in-depth blog on how to connect an existing Angular 5 App to a MongoDB database - something for which I could not find good resources online during the time I researched about the same problem. https://medium.com/@BaaniLeen/connecting-angular-5-app-to-mongodb-database-mean-stack-9b4b4232e219
+3. Studied about how to host the MEAN apps on Heroku, tried deploying a demo MEAN app to Heroku, faced verification issue for integration with mLab (credit card verification needed), found a workaround for that by integrating Heroku from Mlab side, as well as compared between the different methods of Hosting MEAN apps, including AWS. Also discussed with the community why the MEAN app cannot be deployed on GH-Pages.(need a node server running instance)
+https://systers-opensource.slack.com/archives/C99N86T43/p1531657786000017
+https://systers-opensource.slack.com/archives/C99N86T43/p1531720776000090
+4. Discussed about various ways of Documentation and why  I feel Sphinx and RTFM should be used for the same, consistently across different languages.
+https://systers-opensource.slack.com/archives/C99N86T43/p1531599628000041
+5. Attended all teams meeting, 1:1 with Ancy, Janice, Bethany as well as work sessions with May and all my mentors to discuss about code and get feedback about my work. Discussed with Bethany about various aspects of our project. Discussed with May about setting up an instance on AWS instead of Heroku since we do not have an account on the later. Discussed the Pros and cons with Monal. Discussed with May regarding refactoring the code and maintaining consistency of design in the entire website. Also, as discussed with May for the slackopensource inviter, we can do away with the Recaptcha since we already are using GitHub to authenticate the user.
+https://systers-opensource.slack.com/archives/C99N86T43/p1531801913000110
+https://systers-opensource.slack.com/archives/C99N86T43/p1531886711000008
+6. Read about Npm install and the package.json file in depths and wrote a blog about the same : https://medium.com/@BaaniLeen/npm-install-the-magic-command-dc786693e740
+Refer to the review left by Bethany, which motivated me to read more and understand how it works : https://github.com/systers/systers.github.io/pull/240.
+7. Submitted PRs #15,#18, #19 for the slack inviter and working on fixing the minor details while porting the current Home Page to Angular before turning in my work for the same.
+8. Submitted PRs #244, #249 and #250 for Systers.io repo. Refactored the navbar. Aligned the card footers for the project and newcomers page. 
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Fix issues #29, #20, #31 for the slack inviter.
+2. Resolve all codacy errors and incorporate mentor feedback.
+3. Submit another blog about what I learnt about node and Express Apps, how to use Github Authentication, How to Do access express(server side) variables using Jade, why I chose to use Jade instead of HTML, why do we not need a MEAN stack App for the slack inviter, etc.
+4. Add the Newcomers Issues to the systers.io repo. Send a PR for the same.
+5. Finalise upon the Template of the email to be sent with the slack invitation.
+6. Read up on how to use environment variables and add it to gitignore to ensure privacy and security is not compromised.
+7. Shift the Slack App from Local DB to MLab.
+8. Host the apps.
+
+**How does your progress compare to your project schedule?**
+On time.
+
