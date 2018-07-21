@@ -325,6 +325,16 @@ https://systers-opensource.slack.com/archives/C99N86T43/p1531886711000008
 Refer to the review left by Bethany, which motivated me to read more and understand how it works : https://github.com/systers/systers.github.io/pull/240.
 7. Submitted PRs #15,#18, #19 for the slack inviter and working on fixing the minor details while porting the current Home Page to Angular before turning in my work for the same.
 8. Submitted PRs #244, #249 and #250 for Systers.io repo. Refactored the navbar. Aligned the card footers for the project and newcomers page. 
+9. Ported the current website UI to Angular. 
+10. Added Github Authentication. Switched to a NodeJS, ExpressJS app since Angular was not needed since the app does not involve alot of different pages and components and adding Github Authentication for a MEAN app was throwing up alot of unnecessary errors, which could easily be done away with. Also, adding Github Authentication to a MEAN app (latest versions) did not have any good resources online. 
+Tried to run the az-webdev repo, since it was our inspiration for the slack inviter, but according to the instructions mentioned in its contributing guidelines, it was not working. Discussed the error with the community but could not get any breakthrough about how to resolve it. Finally implemented a NodeJS-ExpressJS app, using Jade as the templating engine. Discussed with Bethany about other Templating engines- pros and cons, and decided to stick with Jade. The reason I used Jade instead of HTML was that since I needed to access the server side variables on the client side, Jade inserted the value of the variables at the server side and then converted into HTML to be run at the client side. 
+11. Sent a PR for sending  an email to the email ID of the user mentioned on his/her Github profile. 
+12. Added a basic checkbox for the 'I agree to the TnC'.
+13. Read in-depth about Jade and how to create good UI interfaces in it. Read about Jade-Bootstrap http://rajasegar.github.io/JADE-Bootstrap/getting-started.html. Faced issues with the spacing since unlike the usual Bootstrap spacing, we do not have mt-x or pt-x working for Jade. Looked up how to introduce a new line in Jade in depth and finally came up with the solution : 
+br
+|    
+(A br followed by a pipe which is followed by a few spaces)
+I did try to look up for convertors from Jade to HTML but realised we would not need them as Jade lets us access the Express variables with ease.
 
 **What issues or roadblocks have you encountered this week?**
 N/A
