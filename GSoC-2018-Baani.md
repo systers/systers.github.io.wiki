@@ -362,3 +362,57 @@ N/A
 **How does your progress compare to your project schedule?**
 On time.
 
+### Weekly Status Report for Week 11
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Wrote a blog about Pug : https://medium.com/@BaaniLeen/pug-framework-for-node-applications-fbc5d3c02ee7
+2.  Incorporated mentor feedback and codacy errors for PR #28. Closed all open issues and PRs which have been resolved in the past or have been included in PR#28.
+3. Resolved Merge conflicts from the terminal while resolving PRs - #249, #250.
+4. Read about how to integrate Newcomers issues on a website.
+5. Reviewed PR#248.
+6. Submitted PR#253, #259, #260, #261, #262 for systers.io repo. Fixed UI bugs and changes suggested by mentors.
+7. Reopened PR#28 wrt gsoc2018 branch.
+8. Successfully did a git rebase, and caught on the lost merge conflicts code, after repeated attempts. https://systers-opensource.slack.com/archives/C99N86T43/p1532516259000176 PR#255, #258. #259 on systers.io repo.
+9. Tried out implementing embedding Github issues in the webpage, unsuccessful attempt, finally got some suggestions to use iframes instead. Thanks to @anumeha:) https://systers-opensource.slack.com/archives/C99N86T43/p1532439529000287
+10. Discussed about how the error message should be displayed : https://systers-opensource.slack.com/archives/C99N86T43/p1532482608000068.
+11. Read about Front end performance metrics: https://systers-opensource.slack.com/archives/C99N86T43/p1532534868000100
+12. Attended 1:1 with mentors.
+13. Submitted PR#261 , #257, #263 systers.io repo. Fixed UI bugs and changes suggested by mentors. Resolved merge conflicts.
+14. Gave phase 1 and 2 demos.
+15. Got feedback about the UI implementation for Issue#256 on slack. https://systers-opensource.slack.com/archives/C99N86T43/p1532703809000169
+16. Discussed about the r=all not working for the embedded issues link from Publiclab. Slack LInks: https://systers-opensource.slack.com/archives/C99N86T43/p1532574287000146; https://systers-opensource.slack.com/archives/C99N86T43/p1532574360000105. 
+17. Created an upstream issue for the same on the community-toolbox repo on Publiclab : https://github.com/publiclab/community-toolbox/issues/28
+18. As pointed out by Bethany, read and figured out why on clicking onto an issue in the iframe, we get a blank screen (Github Content security policy does not permit the content to be displayed in the iframe, thus giving an error), The same issue can be accessed by opening in a new tab/window. https://github.com/systers/systers.github.io/pull/263
+19. Reported some improvements/bugs for community website: https://systers-opensource.slack.com/archives/C99N86T43/p1532575856000057 , https://systers-opensource.slack.com/archives/C99N86T43/p1532575977000108, https://systers-opensource.slack.com/archives/C99N86T43/p1532576078000011.
+20. Improvised on the Newcomers Issue Page, tried out various approaches to finally display the projects with their respective issues on the websites, sorted acc to their tech stack. Slack link: https://systers-opensource.slack.com/archives/C99N86T43/p1532619465000180
+21. Had a 1:1 with may and discussed about having first-timers-issue as the label for all repos.
+22. Attended Community session ; Had a 1:1 work session with Janice.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Submit PRs for existing open bugs/issues on systers.github.io/slack inviter repo.
+2. Submit a blog.
+3. Report more UI bugs.
+4. Attend all meetings.
+5. Resolve all codacy errors and incorporate mentor feedback.
+6. Finalise upon the Template of the email to be sent with the slack invitation.
+7. Read up on how to use environment variables and add it to gitignore to ensure privacy and security is not compromised.
+8. Shift the Slack App from Local DB to MLab.
+9. Host the apps.
+
+**How does your progress compare to your project schedule?**
+On time.
+
