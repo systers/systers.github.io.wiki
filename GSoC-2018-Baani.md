@@ -4,13 +4,13 @@
 
 | Days  | Hours (IST) | Meeting | Tool |
 | ----- | ----------- | ------- | ---- |
-| Monday  | 08:00 - 14:00 & 20:00 - 22:00 | N/A | Slack |
-| Tuesday  | 08:00 - 14:00 & 20:00 - 22:00 | 1:1 Meeting Ancy Baani (10:00 - 10:30) | Google Hangouts, Slack |
-| Wednesday  | 08:00 - 13:00 & 19:00 - 22:00 | GH Pages - All Team Meeting (08:00 - 09:00) | Slack, Zoom |
-| Thursday  | 06:00 - 13:00 & 23:00-00:00 | N/A | Slack |
-| Friday  | 06:00 - 13:00 & 21:30-22:30 | GSoC Happy Hour (21:30-22:30) | Slack |
-| Saturday  | 08:00 - 13:00 & 22:00-00:30 | N/A | Slack |
-| Sunday  | 08:00 - 10:00 | N/A | Slack |
+| Monday  | 06:00 - 09:00 & 18:00 - 00:00 | N/A | Slack |
+| Tuesday  | 07:00 - 17:00 | 1:1 Meeting Ancy Baani (10:00 - 10:30) | Google Hangouts, Slack |
+| Wednesday  | 06:00 - 08:00 & 18:00 - 00:00 | GH Pages - All Team Meeting (08:00 - 09:00) | Slack, Zoom |
+| Thursday  | 06:00 - 18:00 & 17:00-23:00 | N/A | Slack |
+| Friday  | 07:00 - 17:00 | GSoC Happy Hour (21:30-22:30) | Slack |
+| Saturday  | 06:00 - 12:00 & 22:00-00:30 | N/A | Slack |
+| Sunday  | 00:00 - 01:30 & 06:00-10:00| N/A | Slack |
 
 ## Short Bio
 
