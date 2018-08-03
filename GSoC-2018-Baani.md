@@ -416,3 +416,51 @@ N/A
 **How does your progress compare to your project schedule?**
 On time.
 
+### Weekly Status Report for Week 11
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Incorporated mentor feedback in PR #263. Resolved merge conflicts.
+2. Submitted PR#264.
+3. Read in depth about how to deploy an existing MEAN app on Heroku. Trying to fix the error by looking at the Heroku logs. Also, since I would need to create a PR for the same, and once the PR is merged, only then can I test the changes, so am trying to replicate the same for a local MEAN repo, learn the crux of what needs to be done and then apply it to our branch and create a PR for the same. https://devcenter.heroku.com/articles/mean-apps-restful-api
+4. Wrote a blog on Embedding Newcomers Issues on webpages. https://medium.com/@BaaniLeen/embedding-newcomers-issues-on-a-webpage-7731dce77dbe
+5. Reviewed PR#265. Requested for it to be closed since it did not follow Systers OSS guidelines.
+6. Attended All teams meetings.
+7. Read and understood the link shared by Anumeha for the deployment of the app and discussed with the community that it is only applicable to Angular Apps being served statically by express(to the best of my understanding) : https://systers-opensource.slack.com/archives/C99N86T43/p1532885542000063
+8. Was able to successfully deploy a NodeJS - MLab demo lab and access the API calls and insert data into MLab and get data from there! https://shrouded-sands-41552.herokuapp.com/api/contacts. Shared about my major takeaways from the same on Slack: https://systers-opensource.slack.com/archives/C99N86T43/p1532974252000390.
+9. Finally deployed the MEAN Stack App on Heroku, with proper connection to MLab:  https://shrouded-sands-41552.herokuapp.com/ . Discussed about the same on Slack: https://systers-opensource.slack.com/archives/C99N86T43/p1533009724000102 and my learnings: https://systers-opensource.slack.com/archives/C99N86T43/p1533010156000131.
+10. Deployed the systers.io MEAN Stack App on heroku through my personal account: https://systers-opensource.slack.com/archives/C99N86T43/p1533062330000356. Resolved the Memory Leakage error. 
+11. The Mlab database was still not getting accessed, discussed with Bethany in the 1:1 meeting and resolved the same. https://systers-opensource.slack.com/archives/C99N86T43/p1533140072000087
+12. Attended 1:1 meetings with all mentors.
+13. Was able to successfully deploy the Systers Slack Inviter App(nodeJS) on Heroku. Created a procfile to run the same since start script was not working. Created PR #36.
+14. Ported from the local DB to the MLab Database.
+15. Github Authentication was not working on the Heroku App. Firstly the issue was since the callback URL also had to be updated in the Github App which was created for doing Github Authentication and since even after that the error repeated, I figured out after online research that the issue was due to cookies being stored on the browser. 
+16. Fixed the request timeout error for Github Authentication after understanding the reason behind it.
+17. Incorporated mentor feedback in PR#264 for systers.io repo.
+18. Conducted AMA Office hour for newcomers. (4 hours every week)
+19. Created the template for the slack inviter email.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Submit PRs for existing open bugs/issues on systers.github.io and slack inviter repo.
+2. Submit a blog.
+3. Report more UI bugs.
+4. Attend all meetings.
+5. Send a PR for the Slack Inviter Email to be sent.
+6. Work on getting the feedback from the community and incorporating that.
+
+**How does your progress compare to your project schedule?**
+On time.
+
