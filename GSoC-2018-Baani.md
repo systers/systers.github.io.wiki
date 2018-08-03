@@ -434,8 +434,8 @@ On time.
 12. Attended 1:1 meetings with all mentors.
 13. Was able to successfully deploy the Systers Slack Inviter App(nodeJS) on Heroku. Created a procfile to run the same since start script was not working. Created PR #36.
 14. Ported from the local DB to the MLab Database.
-15. Github Authentication was not working on the Heroku App. Firstly the issue was since the callback URL also had to be updated in the Github App which was created for doing Github Authentication and since even after that the error repeated, I figured out after online research that the issue was due to cookies being stored on the browser. 
-16. Fixed the request timeout error for Github Authentication after understanding the reason behind it.
+15. Github Authentication was not working on the Heroku App. Firstly the issue was since the callback URL also had to be updated in the Github App which was created for doing Github Authentication and since even after that the error repeated, I figured out after online research that the issue was due to cookies being stored on the browser. https://systers-opensource.slack.com/archives/C99N86T43/p1533222950000167
+16. Fixed the request timeout error for Github Authentication after understanding the reason behind it. https://systers-opensource.slack.com/archives/C99N86T43/p1533222950000167
 17. Incorporated mentor feedback in PR#264 for systers.io repo.
 18. Conducted AMA Office hour for newcomers. (4 hours every week)
 19. Created the template for the slack inviter email.
