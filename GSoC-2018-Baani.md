@@ -464,3 +464,50 @@ N/A
 **How does your progress compare to your project schedule?**
 On time.
 
+### Weekly Status Report for Week 12
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Transferred ownership of the Systers Github Authentication App from BaaniLeen to Systers.
+2. Updated the PR with the new heroku app links.
+3. Conducted AMA Office hour for newcomers. :slightly_smiling_face:
+4. Created PR#275.
+5. Created new bug issues - #270, 271, 272, 273, 274 to be worked upon.
+6. Attended the all teams meeting.
+7. Submitted PR for adding TnC for slack inviter. Faced problem with how to test it locally, since the callback URl for the Github Auth app was updated to the heroku link, and the page on which TnC was to be added had to appear after having Github Authentication. Changed the order of pages showing up to test the app locally.
+8. Attended All Teams meetings.
+9. Wrote a blog.
+10. Created UI for Thank You page in Jade, as well as did routing in NodeJS. Submitted a PR for the same.
+11. Resolved the Heroku App `Cannot GET /<component-name>` error. Submitted a PR for the same.
+12. Fixed the alignment of the Contributors Page on systers.io. Submited a PR for the same.
+13. Discussed about the implementation of the Feedback from the marketing team with May, all the mentors and @anumeha. 
+14. Added Mobile Responsiveness for the Contact Us Page. Submitted a PR for the same.
+15. Updated <br> tag to ;. Created a PR for the same.
+16. Fixed the Newcomers Page UI change (Issue #271). Submitted a PR for the same.
+17. Attended 1:1 meetings with mentors.
+18. Worked on the documentation: https://docs.google.com/document/d/18X83wQjltI2PyWmYqNx4cHvGdTBTu2NaWnlIizdsLO8/edit
+https://systers-opensource.slack.com/archives/C99N86T43/p153369200100006110. Deployed the systers.io MEAN Stack App on heroku through my personal account: https://systers-opensource.slack.com/archives/C99N86T43/p1533062330000356. Resolved the Memory Leakage error. 
+19.  Fixed the error page issue.
+
+**What issues or roadblocks have you encountered this week?**
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Fix all UI bugs.
+2. Submit the final blog.
+3. Attend all meetings.
+4. Incorporating community feedback.
+5. Give my live demo
+
+**How does your progress compare to your project schedule?**
+On time.
