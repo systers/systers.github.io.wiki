@@ -4,6 +4,7 @@ Additionally, as part of their internal current process (Figure 1), companies co
 Review [VMS Requirements document](https://github.com/systers/vms/tree/master/docs)
 
 ## Important Links
+* [Volunteer Management System Website](http://ec2-52-53-177-18.us-west-1.compute.amazonaws.com/en-us/)
 * [Volunteer Management System GitHub Repository](https://github.com/systers/vms)
 * [Volunteer Management System Installation Guide](http://vms.readthedocs.org/en/latest/Installation%20Guide/)
 * [Volunteer Management System Requirements Document](https://github.com/systers/vms/blob/develop/docs/Systers_GSoC14_VMS_Requirements.pdf)
