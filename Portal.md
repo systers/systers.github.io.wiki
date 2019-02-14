@@ -3,9 +3,9 @@ Systers, along with other sub-groups, have several channels where information is
 [Screen shots of community pages on old website](http://wiki.systers.org/open-source/doku.php/portal).
 
 ## Important links
-* [Systers Portal website](http://portal.systers.org/)
+* [Systers Portal Website](http://ec2-54-215-223-241.us-west-1.compute.amazonaws.com/)
 * [Systers Portal GitHub repo](https://github.com/systers/portal)
-* [Systers Portal documentation](http://systers-portal.readthedocs.org/en/develop/)
+* [Systers Portal Documentation](http://systers-portal.readthedocs.org/en/develop/)
 
 ## Application advice
 If you want to become a GSoC student, do the following:
