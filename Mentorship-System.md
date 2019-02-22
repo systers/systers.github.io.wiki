@@ -29,4 +29,4 @@ Application Summary
 
 ## Communicate with Us on Slack!
 
-If you have an idea of how to improve PowerUp, drop us a message on the [#mentorship channel](https://systers-opensource.slack.com/messages/CAE8QK41L/) to discuss it :)
+If you have an idea of how to improve Mentorship System, drop us a message on the [#mentorship-system channel](https://systers-opensource.slack.com/messages/CAE8QK41L/) to discuss it :)
