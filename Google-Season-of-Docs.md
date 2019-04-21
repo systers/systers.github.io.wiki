@@ -19,7 +19,9 @@ Overall we would expect a GH pages site to have some version of the following
   5. Support or contact 
 * Refactor the open source documentation for each active project to have a documentation folder. Some template options are available [here](https://docs.google.com/spreadsheets/d/1EbkqLWYe3FTVKKXsNmr7GYBYysoAl7VuANYWTboQDuw/edit#gid=0)
 We'd expect the documentation to be in similar form as shown below:
-![Mentorship-Android documentation folder](https://drive.google.com/file/d/1pSN9YiprCbFaBe8X5RI6UnsaUQ9_Dpx7/view?usp=sharing) Some of the things this would include are outlining project requirements with the same template (consistent formatting such as .md file and remove heavy .pdf files) and updating all the repos with a .github folder that includes templates.
+![Mentorship-Android documentation folder](https://drive.google.com/file/d/1pSN9YiprCbFaBe8X5RI6UnsaUQ9_Dpx7/view?usp=sharing) 
+
+Some of the things this would include are outlining project requirements with the same template (consistent formatting such as .md file and remove heavy .pdf files) and updating all the repos with a .github folder that includes templates.
 *  Create a set of how-to guides for onboarding to Systers OSS Community. We already have a [contributing guide](https://github.com/systers/systers.github.io/blob/develop/CONTRIBUTING.md) which outlines rules around PR and issue creation but that doesn't help people who are new to open source. For this project, we expect proposals around videos for onboarding, interactive tutorials or anything that helps land the message better :)
 
 # How to get started?
