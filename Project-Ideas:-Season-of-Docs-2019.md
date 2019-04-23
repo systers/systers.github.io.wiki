@@ -20,6 +20,8 @@ We need help on consistency of the app development as well as providing clear op
     * Contributing
       * Rules for contributing
   * Tutorial
+      * Videos on how to use the application for users.
+      * Videos on how to install the project for technical contributors.
   * Support or contact 
   * Project Admin
     * The Problem
