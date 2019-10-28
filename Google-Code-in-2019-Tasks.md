@@ -1,3 +1,15 @@
+## Table of Contents
+* [Expectations](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks#expectations)
+* [Types of Tasks](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks#types-of-tasks)
+* [Task Lifecycle](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks#task-lifecycle)
+* [Task Template](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks#task-template)
+* **Sample Tasks for GCI 2019**
+  * [Coding Tasks](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks#coding-tasks)
+  * [Documentation/Training Tasks](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks#documentationtraining-tasks)
+  * [Outreach/Research Tasks](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks#outreachresearch-tasks)
+  * [Quality Assurance Tasks](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks#quality-assurance-tasks)
+  * [Design Tasks](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks#design-tasks)
+
 ## Expectations
 Google looks for:
 
@@ -60,11 +72,11 @@ Tasks are categorized with the following labels:
 
 **Beginner Task (remove if it's not Beginner)**
 
-***
-
-***
-
-***
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ## Coding Tasks
 ***
@@ -117,6 +129,7 @@ Tasks are categorized with the following labels:
 `* 1. Complete the required task and get it reviewed by the mentors. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request to submit your work.`
 
 **Tags:** mentorship, android, geolocation 
+
 **Categories:** Coding
 
 ***
@@ -139,6 +152,7 @@ Tasks are categorized with the following labels:
 `* 1. Complete the required task and get it reviewed by the mentors. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request to submit your work.`
 
 **Tags:** mentorship, android, notifications 
+
 **Categories:** Coding
 
 ***
@@ -173,6 +187,7 @@ Tasks are categorized with the following labels:
 `3. Create a pull request and submit the link to the pull request here.`
 
 **Tags**: python, flask, rest, http
+
 **Category:** Coding
 
 ***
@@ -201,6 +216,7 @@ Tasks are categorized with the following labels:
 `3. Create a pull request and submit the link to the pull request here.`
 
 **Tags**: Android, okHTTP, REST, HTTP
+
 **Category:** Coding
 
 ***
@@ -217,6 +233,7 @@ Tasks are categorized with the following labels:
 `**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** python, kotlin, mentorship
+
 **Category:** Coding
 
 ***
@@ -444,6 +461,11 @@ Tasks are categorized with the following labels:
 **Category:** Outreach/Research
 
 **Beginner**
+***
+
+
+
+
 
 
 
@@ -612,8 +634,5 @@ Category: Quality Assurance
 **Category:** Design
 
 **Beginner Task**
-
-***
-
 
 ***
