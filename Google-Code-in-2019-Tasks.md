@@ -37,7 +37,7 @@ Install PowerUp Android. || Install PowerUp iOS. || Install Adobe Photoshop. || 
 * Export the .ppt file.
 
 ### Resources: 
-* Ask any questions or directions in the #powerup on [Systers Open Source Slack](http://systers.io/slack-systers-opensource/).
+* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).
 * Research Use Case tests at this [link](url).
 
 ### Work Submission:
