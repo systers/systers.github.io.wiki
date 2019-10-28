@@ -46,7 +46,7 @@ We are also believe it is critical for the next generation to have access and ex
 GCI also is a great program that includes technical and non-technical work in open source.
 
 **How has your organization prepared for Google Code-in 2019?**
-* Systers has created an entire Mentor Handbook (bit.ly/2oClxVK) to detail all of the responsibilities, communication guidelines, and task creation to help with mentor onboarding. Each mentor was required to submit an application detailing their open source and mentoring experience. We received 50+ applications. Since Slack (our previous tool) updated it's policies and does not allow use of their platform by anyone younger than 16 years old, we had to research a new solution for our IRC channel.
+* Systers has created an entire Mentor Handbook [(bit.ly/2oClxVK)](https://bit.ly/2oClxVK) to detail all of the responsibilities, communication guidelines, and task creation to help with mentor onboarding. Each mentor was required to submit an application detailing their open source and mentoring experience. We received 50+ applications. Since Slack (our previous tool) updated it's policies and does not allow use of their platform by anyone younger than 16 years old, we had to research a new solution for our IRC channel.
 
 **Has your organization participated in Google Code-in before?**
 * Yes
