@@ -48,17 +48,18 @@ GCI also is a great program that includes technical and non-technical work in op
 **How has your organization prepared for Google Code-in 2019?**
 
 **Has your organization participated in Google Code-in before?**
-
+* Yes
 **In which years did your organization participate in Code-in?**
-
+* 2017, 2016, 2015
 **Has your organization participated in Google Summer of Code before?**
-
+* Yes
 **In which years did your organization participate in Google Summer of Code?**
-
+* 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2010, 2009
 **How many mentors have committed to participate?**
-
+* 36
 **How do you plan to deal with any holidays or vacations mentors may have planned during the contest period?**
-
+* 
 **How do you plan to deal with unresponsive mentors?**
-
+* 
 **Example Tasks**
+* 
