@@ -204,6 +204,7 @@ Tasks are categorized with the following labels:
 ***
 
 **Task Title**: Add single sign on flow for mentorship-system
+
 **Task Description**:
 
 `Almost all popular apps on the web allow single sign on flow. There is value in this for us as product as we don’t have to act as identity provider for our users. And there is value in this for users who don’t have remember additional passwords or maintain another account. We can also import user information from their apps, whether it is Facebook or Google or LinkedIn and use it to pre-fill some parts of the profile. We want to enable new login screen to have buttons for signing up using Facebook, Twitter, Linkedin and Google. We want access to their public profile including their name, email address, phone number and bio [mandatory] and their contacts/network [optional].`
@@ -217,6 +218,23 @@ Tasks are categorized with the following labels:
 **Category:** Coding
 
 ***
+
+**Task Title**: Unavailable roles for a person should be greyed out when applying as mentor/mentee
+
+**Task Description**:
+
+`When a user clicks on another user's profile they can choose to mentor/apply to be a mentee for them even if it's an invalid option. Grey out the option not applicable.`
+`**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request`
+`**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend`
+`**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
+
+**Tags:** python, mentorship
+
+**Category:** Coding
+
+***
+
+
 
 
 
