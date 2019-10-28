@@ -462,6 +462,38 @@ Tasks are categorized with the following labels:
 **Beginner**
 ***
 
+**Task Title**: Blog about your Google Code-in experience with Systers
+
+**Task Description:**
+
+`**Prerequisite:**`
+`1. Create a [Medium](https://medium.com) account.`
+`2. Must have completed at least 4 tasks with Systers.`
+
+`**Steps:**`
+`Think of experience gained during the competition.`
+`Write it all down in a blog post.`
+`Make to include details about,`
+   `1. Systers organizations`
+   `2. Summary on tasks completed`
+   `3. Problems encountered`
+   `4. Your learning outcomes`
+`Publish the blog post on your Medium blog.`
+
+`**Resources:**`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+
+`**Work Submission:**`
+`Submit the link to the published blog post to the dashboard.`
+
+**Tags:** outreach, no coding needed, gci experience
+
+**Category:** Outreach/Research
+
+***
+
+
+
 
 
 
@@ -666,5 +698,31 @@ Category: Quality Assurance
 **Tags:** design, no-coding-required, mentorship, ui
 
 **Category:** Design, Documentation/Training
+
+***
+
+**Task Title**: Create an app icon Mentorship System.
+
+`Prerequisite:`
+`1. Access to an Android phone.`
+`2. Download the [.apk file](https://github.com/systers/mentorship-android/blob/apk/app-debug.apk) for Mentorship System. - Install "Mentorship-Android" app and setup the project on your local machine.`
+`3. [Alternative] Install "Mentorship-Android" app and setup the project on your local machine.`
+`4. Access to a digital graphics editing software.`
+
+`Steps:`
+`1. Review the application by exploring every screen.`
+`2. Create 3 sketches about app icon designs.`
+`3. Finalize the sketches with color and shading.`
+`4. Save all 6 files (sketches and final, polished designs).`
+
+`Resources:`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+
+`Work Submission:`
+`* Upload your 6 .PNG or .JPG files to this task's dashboard.`
+
+**Tags:** documentation, no coding needed, android
+
+**Category:** Design
 
 ***
