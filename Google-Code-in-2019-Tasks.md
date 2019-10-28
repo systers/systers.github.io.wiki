@@ -448,7 +448,6 @@ Tasks are categorized with the following labels:
 
 `**Resources:**`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
-`Read about PowerUp in the GitHub wiki.`
 `* Read about Mentorship Android in the [GitHub wiki](https://github.com/systers/mentorship-android/wiki).`
 `* Read about Mentorship Android in the [GitHub repo](https://github.com/systers/mentorship-android/).`
 
@@ -619,14 +618,18 @@ Category: Quality Assurance
 
 ***
 
-**Task Title**: Create a UI mock for how personal profiles should look like on mentorship-android
+**Task Title:** Create a UI mock for how personal profiles should look like on mentorship-android
 
-**Task Description**:
+**Task Description:**
 
 `We want to allow people to create their personal profiles for mentorship-android. Users should be able to select unique username/screen-name and profile picture and add a name, bio, location, birth date, website. Sample mock available here: https://docs.google.com/document/d/1r7Cu5nSOE-G7m7Ii4y-cxfKsIhRjXPelWrUDmzJSAL8/edit`
+
 `**Prerequisite:** 1. Install Git`
+
 `**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request`
+
 `**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend`
+
 `**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** design, no-coding-required, mentorship
@@ -634,5 +637,34 @@ Category: Quality Assurance
 **Category:** Design
 
 **Beginner Task**
+
+***
+
+**Task Title:** Prepare a document to verify that the app adapts to different mobile screen sizes
+
+**Task Description:**
+
+`**Prerequisite:** `
+`Install "Mentorship-Android" app and setup the project on your local machine.`
+
+`**Steps:**`
+`Run the application on multiple emulators and verify each screen in the application adapts to every screen size.`
+`Include screenshots for each screen size per feature in tabular format.`
+`The following are the details of columns in the table.`
+`Column Names : | Screen Title | 240x320 | 240x432 | 480x800 | 1024x600 |`
+`First column describes the screen title.`
+`Second, third, fourth, fifth columns should contain the screenshots of the screens in respective sized emulators.`
+`Highlight the row with different color if the screen doesn't adapt to different mobile screen sizes.`
+
+`**Resources:**`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+`* Go through ReadME in https://github.com/systers/mentorship-android for installing and running the application.`
+
+`**Work Submission:**`
+`Link to the Google Doc or upload the documentation file to this dashboard.`
+
+**Tags:** design, no-coding-required, mentorship, ui
+
+**Category:** Design, Documentation/Training
 
 ***
