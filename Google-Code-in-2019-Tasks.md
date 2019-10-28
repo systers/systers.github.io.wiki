@@ -82,13 +82,19 @@ Create a use case test of PowerUp.
 
 
 `**Resources:**`
+
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+
 `* Issue link - https://github.com/systers/mentorship-android/issues`
+
 `* Project link - https://github.com/systers/mentorship-android`
 
 `**Work Submission:**`
+
 `1. Submit a screenshot or GIF of the fixed issue in the PR description.`
+
 `2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.`
+
 `3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** mentorship-android, kotlin, mentorship
