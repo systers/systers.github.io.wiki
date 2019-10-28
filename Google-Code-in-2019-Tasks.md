@@ -54,4 +54,4 @@ Install PowerUp Android. || Install PowerUp iOS. || Install Adobe Photoshop. || 
 **Categories:**
 * Coding, Documentation/Training, Outreach/Research, Quality Assurance, Design (remove any that don't apply)
 
-* Beginner Task (remove if it's not Beginner)
+**Beginner Task (remove if it's not Beginner)**
