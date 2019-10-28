@@ -59,22 +59,18 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 **Task Description**
 
 `**Prerequisite:**`
-
 `Install PowerUp Android. || Install PowerUp iOS. || Install Adobe Photoshop. || Install PowerPoint.`
 
 `**Steps:**`
-
 `* Utilize resources below to learn about Use Case test.`
 `* Create a diagram with PowerPoint using “Shapes.”`
 `* Export the .ppt file.`
 
 `**Resources:**`
-
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
 `* Research Use Case tests at this [link](url).`
 
 `**Work Submission:**`
-
 `* Submit a screenshot of the running application with the time and date visible. || Create an issue with the label "Program: GCI" and attach steps to recreate the bug as well as a .GIF file to show the bug in the application. || Upload a PNG file in the comments section that follows the dimensions of the UI design files. || Create a PR.`
 
 **Tags:**
@@ -129,15 +125,19 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 
 `Show all the mentors available to a mentee by utilising of Geolocation API services. This would enable the mentees to find all the mentors available nearby. `
 `[optionally] a notification can be sent out to the mentee if a new mentor is available in their locality.`
+
 `**Prerequisite:**`
 `1. Access to an Android Device 2. Setup "Mentorship System" project on your local machine. 3. Install Git`
+
 `**Steps:**`
 `1. Fork the project. 2. Create a new branch in your fork and implement this feature. 3. Push all the changes to your new branch and create a pull request to get it reviewed.`
+
 `**Resources:**`
 `* Below are some resources to help you get started:`
     `https://developers.google.com/maps/documentation/geolocation/intro`
     `https://hackernoon.com/a-comprehensive-beginners-guide-to-android-geolocation-tracking-52b1ff18552`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). `
+
 `**Work Submission:**`
 `* 1. Complete the required task and get it reviewed by the mentors. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request to submit your work.`
 
@@ -152,15 +152,19 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 **Task Description:** 
 
 `Notifications can be sent out in case of new mentorship acceptances or requests.`
+
 `**Prerequisite:**`
 `1. Access to an Android Device 2. Setup "Mentorship System" project on your local machine. 3. Install Git`
+
 `**Steps:**`
 `1. Fork the project. 2. Create a new branch in your fork and implement this feature. 3. Push all the changes to your new branch and create a pull request to get it reviewed.`
+
 `**Resources:**`
 `* Below are some resources to help you get started:`
     `https://developer.android.com/guide/topics/ui/notifiers/notifications`
     `https://developer.android.com/training/notify-user/build-notification`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). `
+
 `**Work Submission:**`
 `* 1. Complete the required task and get it reviewed by the mentors. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request to submit your work.`
 
@@ -175,12 +179,13 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 
 **Task Description:**
 
-`### Prerequisite:`
+`**Prerequisite:**`
 `- Setup the [mentorship-backend](https://github.com/systers/mentorship-backend) project locally, Read the [setup guide](https://github.com/systers/mentorship-backend#setup-and-run).`
 `- Setup the [mentorship-android](https://github.com/systers/mentorship-android) project locally, Read the [setup guide](https://github.com/systers/mentorship-android#setting-up-the-project). Install the app on your device or run using an emulator.`
 `- Create an account on the platform by registering [here](http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/register).`
 `- Read the [contributing guidelines](https://github.com/systers/mentorship-android#contributing)`
-`### Steps:`
+
+`**Steps:**`
 `1. Check the responses of the following 4 endpoints which return a list of mentorship-relations.`
   `- [/mentorship_relations/](http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/mentorship_relations)`
   `- [/mentorship_relations/current](http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/mentorship_relations/current)`
@@ -190,10 +195,12 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
  `- **/mentorship_relations/** - Should return all mentorship-relations`
  `- **/mentorship_relations/?relations=past**  - Should return past mentorship-relations`
  `- **/mentorship_relations/?relations=[past,current]**  - Should return past and current mentorship-relations`
+
 `**Resources:**`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
 `* Issue link - https://github.com/systers/mentorship-backend/issues/###`
 `* Project link - https://github.com/systers/mentorship-backend`
+
 `**Work Submission:**`
 `1. Submit a screenshot or GIF of the fixed issue in the PR description.`
 `2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.`
@@ -219,10 +226,12 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 `2. Write an interceptor that will intercept this error and does one of the following`
   `- Try to refresh the token`
   `- Logout the user`
+
 `**Resources:**`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
 `* Issue link - https://github.com/systers/mentorship-android/issues/###`
 `* Project link - https://github.com/systers/mentorship-android`
+
 `**Work Submission:**`
 `1. Submit a screenshot or GIF of the fixed issue in the PR description.`
 `2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.`
@@ -239,10 +248,14 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 **Task Description**:
 
 `Almost all popular apps on the web allow single sign on flow. There is value in this for us as product as we don’t have to act as identity provider for our users. And there is value in this for users who don’t have remember additional passwords or maintain another account. We can also import user information from their apps, whether it is Facebook or Google or LinkedIn and use it to pre-fill some parts of the profile. We want to enable new login screen to have buttons for signing up using Facebook, Twitter, Linkedin and Google. We want access to their public profile including their name, email address, phone number and bio [mandatory] and their contacts/network [optional].`
-`More details here: https://docs.google.com/document/d/1pGPwoV6qGhJ3Vl4n2mFn5yBNeQtxFV4VG-wJDzmhpYg/edit`
+`[Click here for more details.](https://docs.google.com/document/d/1pGPwoV6qGhJ3Vl4n2mFn5yBNeQtxFV4VG-wJDzmhpYg/)`
+
 `**Prerequisite:** 1. Install "Mentorship-Backend" and "mentorship-Android:" app and setup the project on your local machine. 2. Install Git`
+
 `**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request`
+
 `**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend`
+
 `**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** python, kotlin, mentorship
@@ -256,8 +269,11 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 **Task Description**:
 
 `When a user clicks on another user's profile they can choose to mentor/apply to be a mentee for them even if it's an invalid option. Grey out the option not applicable.`
+
 `**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request`
+
 `**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend`
+
 `**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** python, mentorship
@@ -281,24 +297,24 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 `Prerequisite:`
 `1. Access to an Android phone. `
 `2. Download the [.apk file](https://github.com/systers/mentorship-android/blob/apk/app-debug.apk) for Mentorship System. - Install "Mentorship-Android" app and setup the project on your local machine.`
-`3. [Alternative] Install "Mentorship-Android" app and setup the project on your local machine.`
+> `3. [Alternative] Install "Mentorship-Android" app and setup the project on your local machine.`
 
-`Steps:`
+`**Steps:**`
 `1. Fork the Systers' Mentorship System Android repo.`
 `2. Add the images to your forked repo's README.md file.`
 `3. Create a pull request to the main repo.`
 
-`**Alternative Solution**`
-`1. Create a new branch in your fork to solve this issue, name it "improvingDocumentation"`
-`2. Add screenshots of all the screens that are present in the app in the Screenshots heading in the README.md file`
-`3. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.`
-`4. Push all the changes to your "improvingDocumentation" branch and create a pull request.`
+> `**Alternative Solution**`
+> `1. Create a new branch in your fork to solve this issue, name it "improvingDocumentation"`
+> `2. Add screenshots of all the screens that are present in the app in the Screenshots heading in the README.md file`
+> `3. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.`
+> `4. Push all the changes to your "improvingDocumentation" branch and create a pull request.`
 
-`Resources:`
+`**Resources:**`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
 `* Project link - https://github.com/systers/mentorship-android`
 
-`Work Submission:`
+`**Work Submission:**`
 `* Link to the pull request that you created.`
 
 **Tags:** documentation, no coding needed, android
@@ -312,10 +328,10 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 
 **Task Description:**
 
-`Prerequisite:`
+`**Prerequisite:**`
 `1. Laptop or PC that has Windows OS.`
 
-`Steps:`
+`**Steps:**`
 `1. Create a Google Doc.`
 `2. Screenshot every step and write notes on the Google Doc.`
 `3. Install Git.`
@@ -323,11 +339,11 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 `5. Run the application.`
 `6. Add all of the details needed to set-up and run Mentorship System backend to the Google Doc.`
 
-`Resources:`
+`**Resources**:`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
 `* Project link - https://github.com/systers/mentorship-backend`
 
-`Work Submission:`
+`**Work Submission:**`
 `* Link to the Google Doc you created.`
 
 **Tags:** documentation, no coding needed, guides
@@ -341,22 +357,22 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 
 **Task Description:**
 
-`Prerequisite:`
+`**Prerequisite:**`
 `1. GitHub account.`
 `2. Fork "Mentorship-Android" and "Mentorship-Backend" repos to your GitHub account.`
 
-`Steps:`
+`**Steps:**`
 `1. Create a new branch called "updatedValues".`
 `2. Review the set-up documentations.`
 `3. Identify any values are user specific. `
 `4. Replace/edit them with generalized values and give information about them.`
 `5. Merge your changes and submit a pull request to the Systers main repo.`
 
-`Resources:`
+`**Resources:**`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
 `* Project link - [Mentorship-System Android](https://github.com/systers/mentorship-android), [Mentorship-System Backend](https://github.com/systers/mentorship-backend)`
 
-`Work Submission:`
+`**Work Submission:**`
 `* Link to the pull request that you created.`
 
 **Tags:** documentation, no coding needed, android
@@ -372,8 +388,11 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 **Task Description:**
 
 `**Prerequisite:** 1. Install "Mentorship-Backend" app and setup the project on your local machine. 2. Install Git`
+
 `**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request`
+
 `**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend style Refer to this [guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md#38-comments-and-docstrings) for doc strings in python by Google.`
+
 `**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** python, mentorship
@@ -394,18 +413,18 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 
 **Task Description:**
 
-`Prerequisite:`
+`**Prerequisite:**`
 `1. Create a [Medium](https://medium.com) account.`
 
-`Steps:`
+`**Steps:**`
 `1. Research any articles about the effects of mentoring on [Google Scholar](https://scholar.google.com/).`
 `2. Write about your thoughts on the articles you read and explain how mentoring could be important to you.`
 `3. Publish the blog.`
 
-`Resources:`
+`**Resources:**`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
 
-`Work Submission:`
+`**Work Submission:**`
 `1. Link to your published blog post.`
 
 **Tags:** outreach, no coding needed, mentorship
@@ -547,8 +566,11 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 `* Try using the API without sending authentication token -> should receive an error message`
 
 `**Prerequisite:** 1. Install "Mentorship-Backend" app and setup the project on your local machine. 2. Install Git`
+
 `**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request`
+
 `**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend`
+
 `**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** python, mentorship
@@ -564,13 +586,16 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 **Task Description**
 
 `**Prerequisite:** 1. Install "Mentorship-Android" app and setup the project on your local machine. 2. Install Git`
+
 `**Steps:**`
 `1. Create a new branch in your fork to solve this issue.`
 `2. Recreate xml layout for standard android screen widths`
 `3. Push all the changes to your new branch and create a pull request`
+
 `**Resources:**`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-android/issues * Project link - https://github.com/systers/mentorship-android`
 `*[Material Design Guidelines](https://material.io/design/layout/responsive-layout-grid.html#columns-gutters-margins)`
+
 `**Work Submission:** 1. Submit the screenshots of the screen created 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** android, kotlin, mentorship, xml
@@ -584,15 +609,14 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 **Task Description**
 
 `**Prerequisite:** 1. Install "Mentorship-Android" app and setup the project on your local machine. 2. Install Git`
+
 `**Steps:**`
-`1. Create a new branch in your fork to solve this issue. 2.Create3`
-`different tests inside any one activity of your choice . 3. Push all the`
-`changes to your new branch and create a pull request`
+`1. Create a new branch in your fork to solve this issue. 2.Create 3 different tests inside any one activity of your choice. 3. Push all the changes to your new branch and create a pull request`
+
 `**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-android/issues * Project link - https://github.com/systers/mentorship-android`
 `*[Official Documentation](https://developer.android.com/training/testing/unit-testing/local-unit-tests#kotlin)`
-`**Work`
-`Submission:** 1. Submit a screenshot with the results of running tests`
-`as passed 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
+
+`**Work Submission:** 1. Submit a screenshot with the results of running tests as passed 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** android, kotlin, mentorship
 
@@ -604,10 +628,12 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 
 **Task Description**:
 
-`Optimizing your app’s CPU usage has many advantages, such as providing a faster and smoother user experience and preserving device battery life.`
-`You can use the CPU Profiler to inspect your app’s CPU usage and thread activity in real time while interacting with your app, or you can inspect the details in recorded method traces, function traces, and system traces. Use Android Studio to profile CPU and memory usage`
+`Optimizing your app’s CPU usage has many advantages, such as providing a faster and smoother user experience and preserving device battery life. You can use the CPU Profiler to inspect your app’s CPU usage and thread activity in real time while interacting with your app, or you can inspect the details in recorded method traces, function traces, and system traces. Use Android Studio to profile CPU and memory usage.`
+
 `**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request`
+
 `**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend`
+
 `**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** design, no-coding-required, mentorship
@@ -618,13 +644,16 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 
 ***
 
-**Task Title**: Complete a QoS(quality of service) evaluation of different mentorship system APIs
+**Task Title:** Complete a QoS(quality of service) evaluation of different mentorship system APIs
 
-**Task Description**:
+**Task Description:**
 
 `Complete a stress test on mentorship-system APIs by doing 1000+ runs of each API and get numbers for reliability and performance`
+
 `**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request`
+
 `**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend`
+
 `**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** design, no-coding-required, mentorship
@@ -640,24 +669,25 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 
 ## Design Tasks
 ***
+
 **Task Title**: Create tutorial screens for Mentorship System.
 
-`Prerequisite:`
+`**Prerequisite**:`
 `1. Access to an Android phone.`
 `2. Download the [.apk file](https://github.com/systers/mentorship-android/blob/apk/app-debug.apk) for Mentorship System. - Install "Mentorship-Android" app and setup the project on your local machine.`
 `3. [Alternative] Install "Mentorship-Android" app and setup the project on your local machine.`
 `4. Access to a graphics editing software. (Nothing fancy required, Paint.NET is fine.)`
 
-`Steps:`
+`**Steps:**`
 `1. Review the application by exploring every screen.`
 `2. Take screenshots of the Home page, Relations page, and one additional screen of your choice.`
 `3. Edit each screen by adding text to explain what the screen displays.`
 `4. Add any arrows/circles that help new users intuitively navigate the application.`
 
-`Resources:`
+`**Resources:**`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
 
-`Work Submission:`
+`**Work Submission:**`
 `* Upload your 3 edited .PNG or .JPG files to this task.`
 
 **Tags:** documentation, no coding needed, android
@@ -719,24 +749,26 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 
 ***
 
-**Task Title**: Create an app icon Mentorship System.
+**Task Title:** Create an app icon Mentorship System.
 
-`Prerequisite:`
+**Task Description:**
+
+`**Prerequisite:**`
 `1. Access to an Android phone.`
 `2. Download the [.apk file](https://github.com/systers/mentorship-android/blob/apk/app-debug.apk) for Mentorship System. - Install "Mentorship-Android" app and setup the project on your local machine.`
 `3. [Alternative] Install "Mentorship-Android" app and setup the project on your local machine.`
 `4. Access to a digital graphics editing software.`
 
-`Steps:`
+`**Steps:**`
 `1. Review the application by exploring every screen.`
 `2. Create 3 sketches about app icon designs.`
 `3. Finalize the sketches with color and shading.`
 `4. Save all 6 files (sketches and final, polished designs).`
 
-`Resources:`
+`**Resources:**`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
 
-`Work Submission:`
+`**Work Submission:**`
 `* Upload your 6 .PNG or .JPG files to this task's dashboard.`
 
 **Tags:** graphics, icon, no coding needed, android
