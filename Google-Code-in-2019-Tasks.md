@@ -527,7 +527,9 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 `**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** python, mentorship
+
 **Category:** Quality Assurance
+
 **Beginner Task**
 
 ***
@@ -550,7 +552,9 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 `**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** python, mentorship
+
 **Category:** Quality Assurance
+
 **Beginner Task**
 
 ***
@@ -570,6 +574,7 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 `**Work Submission:** 1. Submit the screenshots of the screen created 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
 **Tags:** android, kotlin, mentorship, xml
+
 **Category:** Quality Assurance, Coding
 
 ***
@@ -589,9 +594,9 @@ _Note: After claiming the task in **step 5**, a student can choose to abandon a 
 `Submission:** 1. Submit a screenshot with the results of running tests`
 `as passed 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.`
 
-Tags: android, kotlin, mentorship
+**Tags:** android, kotlin, mentorship
 
-Category: Quality Assurance
+**Category:** Quality Assurance
 
 ***
 
