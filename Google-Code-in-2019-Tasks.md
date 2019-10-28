@@ -61,6 +61,45 @@ Create a use case test of PowerUp.
 **Beginner Task (remove if it's not Beginner)**
 
 ## Coding Tasks
+***
+**Task Title**: Add at least 1 UI test for SignUpActivity
+
+**Task Description**
+
+`**Prerequisite:**`
+
+`1. Install "Mentorship-Android" app and setup the project on your local machine.`
+
+`2. Install Git`
+
+`**Steps:**`
+
+`1. Create a new branch in your fork to solve this issue.`
+
+`2. Fix the issue.`
+
+`3. Push all the changes to your new branch and create a pull request`
+
+
+`**Resources:**`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+`* Issue link - https://github.com/systers/mentorship-android/issues`
+`* Project link - https://github.com/systers/mentorship-android`
+
+`**Work Submission:**`
+`1. Submit a screenshot or GIF of the fixed issue in the PR description.`
+`2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.`
+`3. Create a pull request and submit the link to the pull request here.`
+
+**Tags:** mentorship-android, kotlin, mentorship
+
+**Category:** Coding
+
+**Beginner Task**
+
+***
+
+
 
 ## Documentation/Training Tasks
 
