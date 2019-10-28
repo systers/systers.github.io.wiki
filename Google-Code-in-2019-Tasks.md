@@ -33,11 +33,24 @@ Tasks are categorized with the following labels:
 ## Task Lifecycle
 1. Task is created by Mentors.
 1. Admins review the task to see if it meets Syster's criteria.
-1. Admins publish tasks that include all the components.
-1. Students choose a task.
-1. Students work on the task and submit their work.
-1. Mentors review their work and either give clear feedback and click the "More Work Needed" button **or** accept the work and approve the task. 
-1. Students go back to step 5 if they receive "More Work Needed" **or** students go to step 4 and choose a new task.
+1. Admins "publish" tasks that include all the minimum requirements or ask mentors to provide additional information that is needed.
+1. Students search and look through a tasks list.
+1. Students "claims" the task.
+    * Student can only work on one task at a time until the mentor has accepted their work.
+1. Students work on the task and submit their work. 
+    * Student can ask guidance from mentors and other community members in the [Zulip chat](https://systers-opensource.zulipchat.com/).
+    * Mentor messages occasionally on the task's dashboard to check on student’s progress.
+1. Student submits their work for review.
+1. Mentors evaluate the work.
+    * Accept submission and "approve" the work.
+        * Student finds next task.
+        * Repeats from **step 5**.
+    * Give clear feedback on the changes the student needs to make and then click "More Work Needed" button to alert the student on the review. 
+        * Student incorporates feedback and re-submits.
+        * Repeats from **step 8**.
+
+_Note: After claiming the task in **step 5**, a student can choose to abandon a task at any time._
+
 
 ## Task Template
 
