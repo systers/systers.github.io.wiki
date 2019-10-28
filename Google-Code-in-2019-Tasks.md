@@ -1,0 +1,46 @@
+## Expectations
+Google looks for:
+
+* A mix of tasks across multiple categories. (Code, Documentation/Training, Outreach/Research, Quality Assurance, and Design)
+* Tasks of appropriate scope, length, and complexity.
+* Fully fleshed out descriptions with enough information to get started on.
+* Clear and understandable descriptions and titles.
+* Appropriate tags for searchability.
+
+It is possible to link to external resources for more detail, but the core task description must be on the contest website.
+
+## Types of Tasks
+Tasks are categorized with the following labels:
+
+* **Code:** Tasks related to writing or refactoring code
+* **Documentation/Training:** Tasks related to creating/editing documents and helping others learn more
+* **Outreach/Research:** Tasks related to community management, outreach/marketing, or studying problems and recommending solutions
+* **Quality Assurance:** Tasks related to testing and ensuring code is of high quality
+* **Design:** Tasks related to user experience research or user interface design and interaction
+
+## Task Lifecycle
+* Task is created by Mentors.
+* Admins review the task to see if it meets Syster's criteria.
+* Admins publish tasks that include all the components.
+* Students choose a task.
+* Students work on the task and submit their work.
+* Mentors review their work and either give feedback and submit
+
+## Task Template
+### Prerequisite: 
+
+Install PowerUp Android. || Install PowerUp iOS. || Install Adobe Photoshop. || Install PowerPoint.
+
+### Steps:
+* Utilize resources below to learn about Use Case test.
+* Create a diagram with PowerPoint using “Shapes.”
+* Export the .ppt file.
+
+### Resources: 
+* Ask any questions or directions in the #powerup on [Systers Open Source Slack](http://systers.io/slack-systers-opensource/).
+* Research Use Case tests at this [link](url).
+
+### Work Submission:
+Submit a screenshot of the running application with the time and date visible. || Create an issue with the label "Program: GCI" and attach steps to recreate the bug as well as a .GIF file to show the bug in the application. || Upload a PNG file in the comments section that follows the dimensions of the UI design files. || Create a PR.
+
+
