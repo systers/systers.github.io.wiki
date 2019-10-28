@@ -43,4 +43,6 @@ Install PowerUp Android. || Install PowerUp iOS. || Install Adobe Photoshop. || 
 ### Work Submission:
 Submit a screenshot of the running application with the time and date visible. || Create an issue with the label "Program: GCI" and attach steps to recreate the bug as well as a .GIF file to show the bug in the application. || Upload a PNG file in the comments section that follows the dimensions of the UI design files. || Create a PR.
 
-
+* Tags: mentorship, kotlin (add any relevant tags, remove the ones that irrelevant)
+* Categories: Coding, Documentation/Training, Outreach/Research, Quality Assurance, Design (remove any that don't apply)
+* Beginner Task (remove if it's not Beginner)
