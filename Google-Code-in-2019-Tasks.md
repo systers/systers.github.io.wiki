@@ -28,22 +28,30 @@ Tasks are categorized with the following labels:
 1. Students go back to step 5 if they receive "More Work Needed" **or** students go to step 4 and choose a new task.
 
 ## Task Template
-### Prerequisite: 
+
+### Task Title
+Create a use case test of PowerUp.
+
+**Prerequisite:**
 
 Install PowerUp Android. || Install PowerUp iOS. || Install Adobe Photoshop. || Install PowerPoint.
 
-### Steps:
+**Steps:**
 * Utilize resources below to learn about Use Case test.
 * Create a diagram with PowerPoint using “Shapes.”
 * Export the .ppt file.
 
-### Resources: 
+**Resources:**
 * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).
 * Research Use Case tests at this [link](url).
 
-### Work Submission:
-Submit a screenshot of the running application with the time and date visible. || Create an issue with the label "Program: GCI" and attach steps to recreate the bug as well as a .GIF file to show the bug in the application. || Upload a PNG file in the comments section that follows the dimensions of the UI design files. || Create a PR.
+**Work Submission:**
+* Submit a screenshot of the running application with the time and date visible. || Create an issue with the label "Program: GCI" and attach steps to recreate the bug as well as a .GIF file to show the bug in the application. || Upload a PNG file in the comments section that follows the dimensions of the UI design files. || Create a PR.
 
-* Tags: mentorship, kotlin (add any relevant tags, remove the ones that irrelevant)
-* Categories: Coding, Documentation/Training, Outreach/Research, Quality Assurance, Design (remove any that don't apply)
+**Tags:**
+* mentorship, kotlin (add any relevant tags, remove the ones that irrelevant)
+
+**Categories:**
+* Coding, Documentation/Training, Outreach/Research, Quality Assurance, Design (remove any that don't apply)
+
 * Beginner Task (remove if it's not Beginner)
