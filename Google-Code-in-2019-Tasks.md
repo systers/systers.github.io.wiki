@@ -19,12 +19,13 @@ Tasks are categorized with the following labels:
 * **Design:** Tasks related to user experience research or user interface design and interaction
 
 ## Task Lifecycle
-* Task is created by Mentors.
-* Admins review the task to see if it meets Syster's criteria.
-* Admins publish tasks that include all the components.
-* Students choose a task.
-* Students work on the task and submit their work.
-* Mentors review their work and either give feedback and submit
+1. Task is created by Mentors.
+1. Admins review the task to see if it meets Syster's criteria.
+1. Admins publish tasks that include all the components.
+1. Students choose a task.
+1. Students work on the task and submit their work.
+1. Mentors review their work and either give clear feedback and click the "More Work Needed" button **or** accept the work and approve the task. 
+1. Students go back to step 5 if they receive "More Work Needed" **or** students go to step 4 and choose a new task.
 
 ## Task Template
 ### Prerequisite: 
