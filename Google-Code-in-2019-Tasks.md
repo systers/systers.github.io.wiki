@@ -115,7 +115,6 @@ Tasks are categorized with the following labels:
 `3. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.`
 `4. Push all the changes to your "improvingDocumentation" branch and create a pull request.`
 
-
 `Resources:`
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
 `* Project link - https://github.com/systers/mentorship-android`
@@ -129,8 +128,61 @@ Tasks are categorized with the following labels:
 
 **Beginner**
 
+***
+**Task Title**: Create a "How To Setup" for Mentorship-System Backend on Windows.
+
+`Prerequisite:`
+`1. Laptop or PC that has Windows OS.`
+
+`Steps:`
+`1. Create a Google Doc.`
+`2. Screenshot every step and write notes on the Google Doc.`
+`3. Install Git.`
+`4. Fork the Systers' Mentorship System Backend repo.`
+`5. Run the application.`
+`6. Add all of the details needed to set-up and run Mentorship System backend to the Google Doc.`
+
+`Resources:`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+`* Project link - https://github.com/systers/mentorship-backend`
+
+`Work Submission:`
+`* Link to the Google Doc you created.`
+
+**Tags:** documentation, no coding needed, guides
+
+**Category:** Documentation
+
+**Beginner**
 
 ***
+**Task Title**: Change user-specific values to general values in documentation.
+
+`Prerequisite:`
+`1. GitHub account.`
+`2. Fork "Mentorship-Android" and "Mentorship-Backend" repos to your GitHub account.`
+
+`Steps:`
+`1. Create a new branch called "updatedValues".`
+`2. Review the set-up documentations.`
+`3. Identify any values are user specific. `
+`4. Replace/edit them with generalized values and give information about them.`
+`5. Merge your changes and submit a pull request to the Systers main repo.`
+
+`Resources:`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+`* Project link - [Mentorship-System Android](https://github.com/systers/mentorship-android), [Mentorship-System Backend](https://github.com/systers/mentorship-backend)`
+
+`Work Submission:`
+`* Link to the pull request that you created.`
+
+**Tags:** documentation, no coding needed, android
+
+**Category:** Documentation
+
+**Beginner**
+***
+
 ## Outreach/Research Tasks
 ***
 **Task Title**: Write a blog about the importance on mentorship and why it is needed.
