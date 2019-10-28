@@ -333,6 +333,43 @@ Tags: python, mentorship
 Category: Quality Assurance
 Beginner Task`
 ***
+Task Title: Make the UI Compatible for different screen widths
+Task Description
+**Prerequisite:** 1. Install "Mentorship-Android" app and setup the project on your local machine. 2. Install Git
+**Steps:**
+1. Create a new branch in your fork to solve this issue.
+2. Recreate xml layout for standard android screen widths
+3. Push all the changes to your new branch and create a pull request
+**Resources:**
+* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-android/issues * Project link - https://github.com/systers/mentorship-android
+*[Material Design Guidelines](https://material.io/design/layout/responsive-layout-grid.html#columns-gutters-margins)
+**Work Submission:** 1. Submit the screenshots of the screen created 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.
+Tags: android, kotlin, mentorship,xml
+Category: Quality Assurance, Coding
+***
+
+Task Title: Add JUnit test for any one activity
+Task Description
+**Prerequisite:** 1. Install "Mentorship-Android" app and setup the project on your local machine. 2. Install Git
+**Steps:**
+1. Create a new branch in your fork to solve this issue. 2.Create3
+different tests inside any one activity of your choice . 3. Push all the
+changes to your new branch and create a pull request
+**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-android/issues * Project link - https://github.com/systers/mentorship-android
+*[Official Documentation](https://developer.android.com/training/testing/unit-testing/local-unit-tests#kotlin)
+**Work
+Submission:** 1. Submit a screenshot with the results of running tests
+as passed 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.
+Tags: android, kotlin, mentorship
+Category: Quality Assurance
+***
+
+
+
+
+
+
+
 
 ## Design Tasks
 ***
