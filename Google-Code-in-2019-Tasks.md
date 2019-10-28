@@ -92,6 +92,48 @@ Tasks are categorized with the following labels:
 **Beginner Task**
 
 ***
+Task Title: Add a NearMe Section for the Mentees to find and connectMentors available nearby. 
+Task Description: Show all the mentors available to a mentee by utilising of Geolocation API services. This would enable the mentees to find all the mentors available nearby. 
+[optionally] a notification can be sent out to the mentee if a new mentor is available in their locality.
+**Prerequisite:**
+1. Access to an Android Device 2. Setup "Mentorship System" project on your local machine. 3. Install Git
+**Steps:**
+1. Fork the project. 2. Create a new branch in your fork and implement this feature. 3. Push all the changes to your new branch and create a pull request to get it reviewed.
+**Resources:**
+* Below are some resources to help you get started:
+    https://developers.google.com/maps/documentation/geolocation/intro
+    https://hackernoon.com/a-comprehensive-beginners-guide-to-android-geolocation-tracking-52b1ff18552
+* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). 
+**Work Submission:**
+* 1. Complete the required task and get it reviewed by the mentors. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request to submit your work.
+Tags:
+mentorship, android, geolocation 
+Categories:
+Coding
+***
+Task Title: Notifications feature on Mentorship System
+Task Description: Notifications can be sent out in case of new mentorship acceptances or requests.
+**Prerequisite:**
+1. Access to an Android Device 2. Setup "Mentorship System" project on your local machine. 3. Install Git
+**Steps:**
+1. Fork the project. 2. Create a new branch in your fork and implement this feature. 3. Push all the changes to your new branch and create a pull request to get it reviewed.
+**Resources:**
+* Below are some resources to help you get started:
+    https://developer.android.com/guide/topics/ui/notifiers/notifications
+    https://developer.android.com/training/notify-user/build-notification
+* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). 
+**Work Submission:**
+* 1. Complete the required task and get it reviewed by the mentors. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request to submit your work.
+Tags:
+mentorship, android, notifications 
+Categories:
+Coding
+***
+
+
+
+
+
 
 
 
