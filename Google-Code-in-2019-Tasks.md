@@ -734,7 +734,7 @@ Category: Quality Assurance
 `Work Submission:`
 `* Upload your 6 .PNG or .JPG files to this task's dashboard.`
 
-**Tags:** documentation, no coding needed, android
+**Tags:** graphics, icon, no coding needed, android
 
 **Category:** Design
 
