@@ -110,7 +110,9 @@ Tags:
 mentorship, android, geolocation 
 Categories:
 Coding
+
 ***
+
 Task Title: Notifications feature on Mentorship System
 Task Description: Notifications can be sent out in case of new mentorship acceptances or requests.
 **Prerequisite:**
@@ -128,6 +130,7 @@ Tags:
 mentorship, android, notifications 
 Categories:
 Coding
+
 ***
 
 Issue 1 (mentorship backend)
@@ -156,6 +159,7 @@ Title - Combine 4 Get mentorship_relation endpoint into one
 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.
 3. Create a pull request and submit the link to the pull request here.
 ### Tags - Python, flask, REST, HTTP
+
 ***
 
 Task 2 (mentorship-android)
@@ -179,6 +183,20 @@ Task Title - Intercept 401 error using an okhttp3.Interceptor
 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.
 3. Create a pull request and submit the link to the pull request here.
 ### Tags - Android, okHTTP, REST, HTTP
+
+***
+
+**Task Title**: Add single sign on flow for mentorship-system
+**Task Description**:
+Almost all popular apps on the web allow single sign on flow. There is value in this for us as product as we don’t have to act as identity provider for our users. And there is value in this for users who don’t have remember additional passwords or maintain another account. We can also import user information from their apps, whether it is Facebook or Google or LinkedIn and use it to pre-fill some parts of the profile. We want to enable new login screen to have buttons for signing up using Facebook, Twitter, Linkedin and Google. We want access to their public profile including their name, email address, phone number and bio [mandatory] and their contacts/network [optional].
+More details here: https://docs.google.com/document/d/1pGPwoV6qGhJ3Vl4n2mFn5yBNeQtxFV4VG-wJDzmhpYg/edit
+**Prerequisite:** 1. Install "Mentorship-Backend" and "mentorship-Android:" app and setup the project on your local machine. 2. Install Git
+**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request
+**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend
+**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.
+Tags: python, kotlin, mentorship
+Category: Coding
+
 ***
 
 
@@ -363,7 +381,18 @@ as passed 2. Follow [commit message style guidelines](https://github.com/systers
 Tags: android, kotlin, mentorship
 Category: Quality Assurance
 ***
+**Task Title**: Do a memory and CPU profile of different activity screens on mentorship system app
+**Task Description**:
+Optimizing your app’s CPU usage has many advantages, such as providing a faster and smoother user experience and preserving device battery life.
+You can use the CPU Profiler to inspect your app’s CPU usage and thread activity in real time while interacting with your app, or you can inspect the details in recorded method traces, function traces, and system traces. Use Android Studio to profile CPU and memory usage
+**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request
+**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend
+**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.
+Tags: design, no-coding-required, mentorship
+Category: Quality Assurance
+Beginner Task
 
+***
 
 
 
@@ -398,4 +427,19 @@ Category: Quality Assurance
 **Category:** Design
 
 **Beginner**
+
 ***
+
+**Task Title**: Create a UI mock for how personal profiles should look like on mentorship-android
+**Task Description**:
+We want to allow people to create their personal profiles for mentorship-android. Users should be able to select unique username/screen-name and profile picture and add a name, bio, location, birth date, website. Sample mock available here: https://docs.google.com/document/d/1r7Cu5nSOE-G7m7Ii4y-cxfKsIhRjXPelWrUDmzJSAL8/edit
+**Prerequisite:** 1. Install Git
+**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request
+**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend
+**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.
+Tags: design, no-coding-required, mentorship
+Category: Design
+Beginner Task
+
+***
+
