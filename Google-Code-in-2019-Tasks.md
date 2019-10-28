@@ -60,9 +60,11 @@ Tasks are categorized with the following labels:
 
 **Beginner Task (remove if it's not Beginner)**
 
+***
 
+***
 
-
+***
 
 ## Coding Tasks
 ***
@@ -613,3 +615,5 @@ Category: Quality Assurance
 
 ***
 
+
+***
