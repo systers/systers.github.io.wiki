@@ -290,6 +290,20 @@ Category: Coding
 
 **Beginner**
 ***
+Task Title: Add doc strings to mentorship-backend code
+Task Description
+**Prerequisite:** 1. Install "Mentorship-Backend" app and setup the project on your local machine. 2. Install Git
+**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request
+**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend style Refer to this [guide](https://github.com/google/styleguide/blob/gh-pages/pyguide.md#38-comments-and-docstrings) for doc strings in python by Google.
+**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.
+Tags: python, mentorship
+Category: Documentation/Training, Coding
+Beginner Task
+***
+
+
+
+
 
 ## Outreach/Research Tasks
 ***
