@@ -383,7 +383,65 @@ Tasks are categorized with the following labels:
 **Beginner**
 
 ***
+**Task Title**: Create a video on how to setup Mentorship Android Application.
 
+**Task Description:**
+
+`**Prerequisite:**`
+`* Read about Mentorship System.`
+`* Setup Mentorship Android application in your personal computer.`
+
+`**Steps:**`
+`* Create a video with all steps to follow in order setup Mentorship Android application.`
+`* Upload the video to Youtube.`
+
+`**Resources:**`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+`* Read about Mentorship Android in the [GitHub wiki](https://github.com/systers/mentorship-android/wiki).`
+`* Read about Mentorship Android in the [GitHub repo](https://github.com/systers/mentorship-android/).`
+
+`**Work Submission:**`
+`Submit the link of the published video to the dashboard.`
+
+**Tags:** outreach, mentorship, video editing
+
+**Category:** Outreach/Research, Documentation/Training
+
+***
+
+**Task Title**: Create a 'Frequently Asked Question' list for Mentorship System
+
+
+**Task Description:**
+
+`**Prerequisite:**`
+`Knowledge on Mentorship System.`
+
+`**Steps:**`
+`Read about the Mentorship application.`
+`List down 15 Frequently Asked Questions on Mentorship and its answers.`
+`Include questions from the following areas,`
+   `1. Functionality of Mentorship`
+   `2. Target Audience`
+   `3. Purpose of the application`
+   `4. Systers organization`
+   `5. GitHub details of Mentorship application`
+
+`**Resources:**`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+`Read about PowerUp in the GitHub wiki.`
+`* Read about Mentorship Android in the [GitHub wiki](https://github.com/systers/mentorship-android/wiki).`
+`* Read about Mentorship Android in the [GitHub repo](https://github.com/systers/mentorship-android/).`
+
+`**Work Submission:**`
+`Submit a .pdf or . docx file. You may provide a link to a Google Doc with the statements.`
+
+
+**Tags:** outreach, no coding needed, mentorship
+
+**Category:** Outreach/Research
+
+**Beginner**
 
 
 
