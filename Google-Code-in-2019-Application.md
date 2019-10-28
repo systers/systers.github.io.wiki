@@ -9,6 +9,7 @@
 * Helping women find their potential in code. You are not alone.
 
 **Long Description (1500 Char Limit - using "limited markdown" syntax)**
+<br>
 `# About`
 <br>
 `Systers is an international AnitaB.org community encouraging the participation of all women involved in technology. We have over 8,500 members from more than 70 countries around the world. **We welcome the participation of women technologists of all ages at any stage of their studies or careers.** Systers Open Source is a sub-community of Systers that has over 1,500 members from more than 15 time zones.`
@@ -34,8 +35,8 @@
 * kotlin, android, python, flask, graphics
 
 **Contact Methods**
-Chat: http://systers-opensource.zulipchat.com
-Contact Email: systers-os-admins@googlegroups.com
+* Chat: http://systers-opensource.zulipchat.com
+* Contact Email: systers-os-admins@googlegroups.com
 
 
 ## Application Questions
@@ -44,3 +45,20 @@ Contact Email: systers-os-admins@googlegroups.com
 We are also believe it is critical for the next generation to have access and exposure to technical women as role models because it will inspire and motivate young women to pursue their career in computing.
 GCI also is a great program that includes technical and non-technical work in open source.
 
+**How has your organization prepared for Google Code-in 2019?**
+
+**Has your organization participated in Google Code-in before?**
+
+**In which years did your organization participate in Code-in?**
+
+**Has your organization participated in Google Summer of Code before?**
+
+**In which years did your organization participate in Google Summer of Code?**
+
+**How many mentors have committed to participate?**
+
+**How do you plan to deal with any holidays or vacations mentors may have planned during the contest period?**
+
+**How do you plan to deal with unresponsive mentors?**
+
+**Example Tasks**
