@@ -63,10 +63,12 @@ GCI also is a great program that includes technical and non-technical work in op
 * 36
 
 **How do you plan to deal with any holidays or vacations mentors may have planned during the contest period?**
-* 
+* During holidays/vacation, we ask every mentor to update our Google Code-in Calendar with "Vacation: MentorName" and admins will check weekly at a scrum meeting to confirm anyone who is on vacation that week. Admins are responsible to un-publish tasks that have no available mentors.
+Systers requires that each task have at least 2 mentors assigned, admins will not publish the task unless the minimum criteria is met. All these precautions help monitor and maintain tasks with available mentors.
 
 **How do you plan to deal with unresponsive mentors?**
-* 
+* Mentors have to apply each year. We ask if they can commit to participate with Systers for a minimum of 5~10 hours per week from November 2019 through February 2020. Anyone who answers "no" is not selected as a mentor.
+In the application, it is mandatory to agree to follow Google's Mentor Responsibilities and Systers' Mentor Expectations (bit.ly/2oClxVK). Our expectations listed in "Communication Guidelines" states "Admins will issue two warnings to inactive mentors before removing a mentor."
 
 **Example Tasks**
-* 
+* [Google Code-in 2019 Sample Tasks](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks)
