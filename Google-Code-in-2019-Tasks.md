@@ -124,7 +124,7 @@ Tasks are categorized with the following labels:
 
 **Tags:** documentation, no coding needed, android
 
-**Category:** Documentation
+**Category:** Documentation/Training, Outreach/Research
 
 **Beginner**
 
@@ -151,7 +151,7 @@ Tasks are categorized with the following labels:
 
 **Tags:** documentation, no coding needed, guides
 
-**Category:** Documentation
+**Category:** Documentation/Training
 
 **Beginner**
 
@@ -178,7 +178,7 @@ Tasks are categorized with the following labels:
 
 **Tags:** documentation, no coding needed, android
 
-**Category:** Documentation
+**Category:** Documentation/Training
 
 **Beginner**
 ***
@@ -209,6 +209,9 @@ Tasks are categorized with the following labels:
 ***
 
 ## Quality Assurance Tasks
+***
+
+***
 
 ## Design Tasks
 ***
