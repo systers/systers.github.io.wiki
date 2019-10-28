@@ -330,6 +330,9 @@ Beginner Task
 **Beginner**
 ***
 
+
+
+
 ## Quality Assurance Tasks
 ***
 **Task Title**: Add pylint to deploy script configuration for QA checks
@@ -407,7 +410,15 @@ Category: Quality Assurance
 Beginner Task
 
 ***
-
+**Task Title**: Complete a QoS(quality of service) evaluation of different mentorship system APIs
+**Task Description**:
+Complete a stress test on mentorship-system APIs by doing 1000+ runs of each API and get numbers for reliability and performance
+**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request
+**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend
+**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.
+Tags: design, no-coding-required, mentorship
+Category: Quality Assurance
+***
 
 
 
