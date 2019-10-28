@@ -67,37 +67,25 @@ Create a use case test of PowerUp.
 **Task Description**
 
 `**Prerequisite:**`
-
 `1. Install "Mentorship-Android" app and setup the project on your local machine.`
-
 `2. Install Git`
 
 `**Steps:**`
-
 `1. Create a new branch in your fork to solve this issue.`
-
 `2. Fix the issue.`
-
 `3. Push all the changes to your new branch and create a pull request`
 
-
 `**Resources:**`
-
 `* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
-
 `* Issue link - https://github.com/systers/mentorship-android/issues`
-
 `* Project link - https://github.com/systers/mentorship-android`
 
 `**Work Submission:**`
-
 `1. Submit a screenshot or GIF of the fixed issue in the PR description.`
-
 `2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.`
-
 `3. Create a pull request and submit the link to the pull request here.`
 
-**Tags:** mentorship-android, kotlin, mentorship
+**Tags:** android, kotlin, mentorship
 
 **Category:** Coding
 
@@ -108,9 +96,91 @@ Create a use case test of PowerUp.
 
 
 ## Documentation/Training Tasks
+***
+**Task Title**: Add screenshots of mentorship-android app in README.md file so that new contributors will get better understand the project.
 
+`Prerequisite:`
+`1. Access to an Android phone. `
+`2. Download the [.apk file](https://github.com/systers/mentorship-android/blob/apk/app-debug.apk) for Mentorship System. - Install "Mentorship-Android" app and setup the project on your local machine.`
+`3. [Alternative] Install "Mentorship-Android" app and setup the project on your local machine.`
+
+`Steps:`
+`1. Fork the Systers' Mentorship System Android repo.`
+`2. Add the images to your forked repo's README.md file.`
+`3. Create a pull request to the main repo.`
+
+`**Alternative Solution**`
+`1. Create a new branch in your fork to solve this issue, name it "improvingDocumentation"`
+`2. Add screenshots of all the screens that are present in the app in the Screenshots heading in the README.md file`
+`3. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.`
+`4. Push all the changes to your "improvingDocumentation" branch and create a pull request.`
+
+
+`Resources:`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+`* Project link - https://github.com/systers/mentorship-android`
+
+`Work Submission:`
+`* Link to the pull request that you created.`
+
+**Tags:** documentation, no coding needed, android
+
+**Category:** Documentation
+
+**Beginner**
+
+
+***
 ## Outreach/Research Tasks
+***
+**Task Title**: Write a blog about the importance on mentorship and why it is needed.
+
+`Prerequisite:`
+`1. Create a [Medium](https://medium.com) account.`
+
+`Steps:`
+`1. Research any articles about the effects of mentoring on [Google Scholar](https://scholar.google.com/).`
+`2. Write about your thoughts on the articles you read and explain how mentoring could be important to you.`
+`3. Publish the blog.`
+
+`Resources:`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+
+`Work Submission:`
+`1. Link to your published blog post.`
+
+**Tags:** outreach, no coding needed, mentorship
+
+**Category:** Outreach/Research
+
+**Beginner**
 
 ## Quality Assurance Tasks
 
 ## Design Tasks
+***
+**Task Title**: Create tutorial screens for Mentorship System.
+
+`Prerequisite:`
+`1. Access to an Android phone.`
+`2. Download the [.apk file](https://github.com/systers/mentorship-android/blob/apk/app-debug.apk) for Mentorship System. - Install "Mentorship-Android" app and setup the project on your local machine.`
+`3. [Alternative] Install "Mentorship-Android" app and setup the project on your local machine.`
+`4. Access to a graphics editing software. (Nothing fancy required, Paint.NET is fine.)`
+
+`Steps:`
+`1. Review the application by exploring every screen.`
+`2. Take screenshots of the Home page, Relations page, and one additional screen of your choice.`
+`3. Edit each screen by adding text to explain what the screen displays.`
+`4. Add any arrows/circles that help new users intuitively navigate the application.`
+
+`Resources:`
+`* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).`
+
+`Work Submission:`
+`* Upload your 3 edited .PNG or .JPG files to this task.`
+
+**Tags:** documentation, no coding needed, android
+
+**Category:** Design
+
+**Beginner**
