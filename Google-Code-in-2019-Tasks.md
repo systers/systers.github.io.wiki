@@ -7,7 +7,7 @@ Google looks for:
 * Clear and understandable descriptions and titles.
 * Appropriate tags for searchability.
 
-It is possible to link to external resources for more detail, but the core task description must be on the contest website.
+_It is possible to link to external resources for more detail, but the core task description must be on the contest website._
 
 ## Types of Tasks
 Tasks are categorized with the following labels:
@@ -29,10 +29,10 @@ Tasks are categorized with the following labels:
 
 ## Task Template
 
-### Task Title
-Create a use case test of PowerUp.
+**Task Title**: Create a use case test of PowerUp.
 
-### Task Description
+**Task Description**
+
 `**Prerequisite:**`
 
 `Install PowerUp Android. || Install PowerUp iOS. || Install Adobe Photoshop. || Install PowerPoint.`
@@ -154,6 +154,7 @@ Create a use case test of PowerUp.
 **Category:** Outreach/Research
 
 **Beginner**
+***
 
 ## Quality Assurance Tasks
 
@@ -184,3 +185,4 @@ Create a use case test of PowerUp.
 **Category:** Design
 
 **Beginner**
+***
