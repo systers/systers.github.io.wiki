@@ -130,8 +130,56 @@ Categories:
 Coding
 ***
 
+Issue 1 (mentorship backend)
+Title - Combine 4 Get mentorship_relation endpoint into one
+### Prerequisite:
+- Setup the [mentorship-backend](https://github.com/systers/mentorship-backend) project locally, Read the [setup guide](https://github.com/systers/mentorship-backend#setup-and-run).
+- Setup the [mentorship-android](https://github.com/systers/mentorship-android) project locally, Read the [setup guide](https://github.com/systers/mentorship-android#setting-up-the-project). Install the app on your device or run using an emulator.
+- Create an account on the platform by registering [here](http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/register).
+- Read the [contributing guidelines](https://github.com/systers/mentorship-android#contributing)
+### Steps:
+1. Check the responses of the following 4 endpoints which return a list of mentorship-relations.
+  - [/mentorship_relations/](http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/mentorship_relations)
+  - [/mentorship_relations/current](http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/mentorship_relations/current)
+  - [/mentorship_relations/past](http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/mentorship_relations/past)
+  - [/mentorship_relations/pending](http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/mentorship_relations/pending)
+2. Combine these 4 into one **/mentorship_relations/**. The endpoint should accept query parameters in the URL and return the relations accordingly. eg
+ - **/mentorship_relations/** - Should return all mentorship-relations
+ - **/mentorship_relations/?relations=past**  - Should return past mentorship-relations
+ - **/mentorship_relations/?relations=[past,current]**  - Should return past and current mentorship-relations
+### Resources:
+* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).
+* Issue link - https://github.com/systers/mentorship-backend/issues/###
+* Project link - https://github.com/systers/mentorship-backend
+### Work Submission:
+1. Submit a screenshot or GIF of the fixed issue in the PR description.
+2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.
+3. Create a pull request and submit the link to the pull request here.
+### Tags - Python, flask, REST, HTTP
+***
 
-
+Task 2 (mentorship-android)
+Task Title - Intercept 401 error using an okhttp3.Interceptor
+### Prerequisite:
+- Setup the [mentorship-backend](https://github.com/systers/mentorship-backend) project locally, Read the [setup guide](https://github.com/systers/mentorship-backend#setup-and-run).
+- Setup the [mentorship-android](https://github.com/systers/mentorship-android) project locally, Read the [setup guide](https://github.com/systers/mentorship-android#setting-up-the-project). Install the app on your device or run using an emulator.
+- Create an account on the platform by registering [here](http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/register).
+- Read the [contributing guidelines](https://github.com/systers/mentorship-android#contributing)
+### Task description:
+1. When a request is made using an expired auth token, the server will send an error with code 401,
+2. Write an interceptor that will intercept this error and does one of the following
+  - Try to refresh the token
+  - Logout the user
+### Resources:
+* If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci).
+* Issue link - https://github.com/systers/mentorship-android/issues/###
+* Project link - https://github.com/systers/mentorship-android
+### Work Submission:
+1. Submit a screenshot or GIF of the fixed issue in the PR description.
+2. Follow [commit message style guidelines](https://github.com/systers/mentorship-android/wiki/Commit-Message-Style-Guide) while adding message to commit.
+3. Create a pull request and submit the link to the pull request here.
+### Tags - Android, okHTTP, REST, HTTP
+***
 
 
 
