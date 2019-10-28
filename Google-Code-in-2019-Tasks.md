@@ -210,7 +210,38 @@ Tasks are categorized with the following labels:
 
 ## Quality Assurance Tasks
 ***
+**Task Title**: Add pylint to deploy script configuration for QA checks
 
+Task Description
+
+`**Prerequisite:** 1. Install "Mentorship-Backend" app and setup the project on your local machine. 2. Install Git
+**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request
+
+**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend
+
+**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.
+
+Tags: python, mentorship
+Category: Quality Assurance
+Beginner Task`
+
+**Task Title**: Add tests for Revoking admin role API
+**Task Description**:
+Have a test function for each of this cases:
+* Revoking a user which is an admin, when the current user is an admin -> should receive a success message, and remove the admin status from the revoked user
+* Revoking a user which is not an admin -> should receive a message indicating the user is not an admin
+* Revoking a user as an admin, when the current user is not an admin -> should receive an error message
+* Revoking a non-existent user -> should receive error message
+* Revoke self the admin role, should only work if the user is not the only user
+* Try using the API without sending authentication token -> should receive an error message
+
+`**Prerequisite:** 1. Install "Mentorship-Backend" app and setup the project on your local machine. 2. Install Git
+**Steps:** 1. Create a new branch in your fork to solve this issue. 2. Fix the issue. 3. Push all the changes to your new branch and create a pull request
+**Resources:** * If you need help or get lost, post a response to our [questions topic](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci/topic/questions/near/179233258) in our [#gci stream](https://systers-opensource.zulipchat.com/#narrow/stream/212722-gci). * Issue link - https://github.com/systers/mentorship-backend/issues * Project link - https://github.com/systers/mentorship-backend
+**Work Submission:** 1. Submit a screenshot or GIF of the fixed issue in the PR description. 2. Follow [commit message style guidelines](https://github.com/systers/mentorship-backend/wiki/Commit-Message-Style-Guide) while adding message to commit. 3. Create a pull request and submit the link to the pull request here.
+Tags: python, mentorship
+Category: Quality Assurance
+Beginner Task`
 ***
 
 ## Design Tasks
