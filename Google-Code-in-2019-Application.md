@@ -70,6 +70,3 @@ Systers requires that each task have at least 2 mentors assigned, admins will no
 **How do you plan to deal with unresponsive mentors?**
 * Mentors have to apply each year. We ask if they can commit to participate with Systers for a minimum of 5~10 hours per week from November 2019 through February 2020. Anyone who answers "no" is not selected as a mentor.
 In the application, it is mandatory to agree to follow Google's Mentor Responsibilities and Systers' Mentor Expectations [(bit.ly/2oClxVK)](https://bit.ly/2oClxVK). Our expectations listed in "Communication Guidelines" states "Admins will issue two warnings to inactive mentors before removing a mentor."
-
-**Example Tasks**
-* [Google Code-in 2019 Sample Tasks](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Tasks)
