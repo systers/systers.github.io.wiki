@@ -30,7 +30,7 @@
 **Programs application pages**
 
 * [Google Code-in 2019 Application](https://github.com/systers/systers.github.io/wiki/Google-Code-in-2019-Application)
-* [GSoC 2016](GSoC-2016)
-* [GSoC 2017](GSoC-2017)
-* [GSoC 2018](GSoC-2018)
 * [GSoC 2019](GSoC-2019)
+* [GSoC 2018](GSoC-2018)
+* [GSoC 2017](GSoC-2017)
+* [GSoC 2016](GSoC-2016)
